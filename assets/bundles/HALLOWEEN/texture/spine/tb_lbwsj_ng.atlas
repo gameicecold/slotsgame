@@ -1,0 +1,41 @@
+
+tb_lbwsj_ng.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 311, 54
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+bt
+  rotate: false
+  xy: 311, 115
+  size: 177, 111
+  orig: 177, 111
+  offset: 0, 0
+  index: -1
+ng
+  rotate: false
+  xy: 0, 43
+  size: 178, 183
+  orig: 178, 183
+  offset: 0, 0
+  index: -1
+ng2
+  rotate: false
+  xy: 180, 51
+  size: 129, 175
+  orig: 129, 175
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 0, 0
+  size: 159, 41
+  orig: 159, 41
+  offset: 0, 0
+  index: -1

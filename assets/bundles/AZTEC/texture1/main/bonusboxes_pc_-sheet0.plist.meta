@@ -1,0 +1,111 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "9834b9e2-e227-453e-adb2-6da55d00c2ef",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "478a4": {
+      "importer": "sprite-frame",
+      "uuid": "9834b9e2-e227-453e-adb2-6da55d00c2ef@478a4",
+      "displayName": "",
+      "id": "478a4",
+      "name": "img_001",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "9834b9e2-e227-453e-adb2-6da55d00c2ef",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 171,
+        "width": 347,
+        "height": 155,
+        "rawWidth": 347,
+        "rawHeight": 155,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "4b443c69-4b16-4b81-bd66-8d741e5e3f05@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0bee6": {
+      "importer": "sprite-frame",
+      "uuid": "9834b9e2-e227-453e-adb2-6da55d00c2ef@0bee6",
+      "displayName": "",
+      "id": "0bee6",
+      "name": "img_002",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "9834b9e2-e227-453e-adb2-6da55d00c2ef",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 347,
+        "height": 168,
+        "rawWidth": 347,
+        "rawHeight": 168,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "4b443c69-4b16-4b81-bd66-8d741e5e3f05@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "bonusboxes_pc_-sheet0.png",
+    "format": 2,
+    "textureUuid": "4b443c69-4b16-4b81-bd66-8d741e5e3f05@6c48a",
+    "uuid": "9834b9e2-e227-453e-adb2-6da55d00c2ef"
+  }
+}

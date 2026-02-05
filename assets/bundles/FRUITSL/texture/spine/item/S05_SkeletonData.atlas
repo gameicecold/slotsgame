@@ -1,0 +1,229 @@
+S05_SkeletonData.png
+size: 1720,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Lantern_rays
+  rotate: true
+  xy: 504,473
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+Lantern_rays1
+  rotate: true
+  xy: 2,473
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+drop_1
+  rotate: true
+  xy: 535,2
+  size: 22,36
+  orig: 22,36
+  offset: 0,0
+  index: -1
+drop_2
+  rotate: true
+  xy: 489,2
+  size: 22,44
+  orig: 22,44
+  offset: 0,0
+  index: -1
+drop_3
+  rotate: true
+  xy: 573,5
+  size: 19,35
+  orig: 19,35
+  offset: 0,0
+  index: -1
+drop_4
+  rotate: false
+  xy: 859,9
+  size: 14,15
+  orig: 14,15
+  offset: 0,0
+  index: -1
+drop_6
+  rotate: false
+  xy: 890,11
+  size: 13,13
+  orig: 13,13
+  offset: 0,0
+  index: -1
+drop_7
+  rotate: true
+  xy: 875,10
+  size: 14,13
+  orig: 14,13
+  offset: 0,0
+  index: -1
+drop_8
+  rotate: false
+  xy: 905,11
+  size: 13,13
+  orig: 13,13
+  offset: 0,0
+  index: -1
+drop_9
+  rotate: false
+  xy: 727,2
+  size: 9,9
+  orig: 9,9
+  offset: 0,0
+  index: -1
+drum_particles
+  rotate: true
+  xy: 1006,473
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+melon copy 3
+  rotate: true
+  xy: 489,26
+  size: 445,424
+  orig: 445,424
+  offset: 0,0
+  index: -1
+melon_shadow
+  rotate: false
+  xy: 2,7
+  size: 485,464
+  orig: 485,464
+  offset: 0,0
+  index: -1
+melondrop_1
+  rotate: false
+  xy: 915,38
+  size: 11,11
+  orig: 11,11
+  offset: 0,0
+  index: -1
+melondrop_2
+  rotate: false
+  xy: 738,3
+  size: 8,8
+  orig: 8,8
+  offset: 0,0
+  index: -1
+melondrop_3
+  rotate: true
+  xy: 756,6
+  size: 18,16
+  orig: 18,16
+  offset: 0,0
+  index: -1
+melondrop_4
+  rotate: true
+  xy: 915,51
+  size: 13,11
+  orig: 13,11
+  offset: 0,0
+  index: -1
+melondrop_5
+  rotate: true
+  xy: 844,7
+  size: 17,13
+  orig: 17,13
+  offset: 0,0
+  index: -1
+melondrop_6
+  rotate: false
+  xy: 915,26
+  size: 11,10
+  orig: 11,10
+  offset: 0,0
+  index: -1
+melondrop_7
+  rotate: true
+  xy: 827,7
+  size: 17,15
+  orig: 17,15
+  offset: 0,0
+  index: -1
+melondrop_8
+  rotate: true
+  xy: 920,13
+  size: 11,10
+  orig: 11,10
+  offset: 0,0
+  index: -1
+reflection
+  rotate: true
+  xy: 1202,55
+  size: 416,270
+  orig: 416,270
+  offset: 0,0
+  index: -1
+seed_1
+  rotate: true
+  xy: 801,13
+  size: 11,24
+  orig: 11,24
+  offset: 0,0
+  index: -1
+seed_2
+  rotate: true
+  xy: 727,13
+  size: 11,27
+  orig: 11,27
+  offset: 0,0
+  index: -1
+seed_3
+  rotate: true
+  xy: 774,13
+  size: 11,25
+  orig: 11,25
+  offset: 0,0
+  index: -1
+seed_4
+  rotate: true
+  xy: 632,8
+  size: 16,26
+  orig: 16,26
+  offset: 0,0
+  index: -1
+seed_5
+  rotate: false
+  xy: 610,3
+  size: 20,21
+  orig: 20,21
+  offset: 0,0
+  index: -1
+seed_6
+  rotate: true
+  xy: 699,11
+  size: 13,26
+  orig: 13,26
+  offset: 0,0
+  index: -1
+seed_7
+  rotate: false
+  xy: 660,3
+  size: 17,21
+  orig: 17,21
+  offset: 0,0
+  index: -1
+seed_8
+  rotate: false
+  xy: 679,5
+  size: 18,19
+  orig: 18,19
+  offset: 0,0
+  index: -1
+slice copy
+  rotate: true
+  xy: 1474,107
+  size: 364,244
+  orig: 364,244
+  offset: 0,0
+  index: -1
+slice_shadow
+  rotate: true
+  xy: 915,66
+  size: 405,285
+  orig: 405,285
+  offset: 0,0
+  index: -1

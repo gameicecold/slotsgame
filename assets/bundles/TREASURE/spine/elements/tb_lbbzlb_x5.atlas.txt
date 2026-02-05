@@ -1,0 +1,90 @@
+
+tb_lbbzlb_x5.png
+size: 194,703
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: true
+  xy: 115, 166
+  size: 103, 73
+  orig: 109, 77
+  offset: 4, 2
+  index: -1
+a2
+  rotate: false
+  xy: 0, 424
+  size: 129, 127
+  orig: 131, 129
+  offset: 1, 1
+  index: -1
+a3
+  rotate: true
+  xy: 152, 574
+  size: 129, 28
+  orig: 131, 30
+  offset: 1, 1
+  index: -1
+b1
+  rotate: true
+  xy: 124, 271
+  size: 151, 70
+  orig: 157, 76
+  offset: 3, 3
+  index: -1
+b2
+  rotate: true
+  xy: 131, 428
+  size: 123, 53
+  orig: 129, 59
+  offset: 3, 3
+  index: -1
+c1
+  rotate: false
+  xy: 98, 79
+  size: 94, 85
+  orig: 100, 99
+  offset: 4, 6
+  index: -1
+c2
+  rotate: false
+  xy: 0, 553
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+c6
+  rotate: true
+  xy: 84, 0
+  size: 77, 78
+  orig: 90, 84
+  offset: 9, 3
+  index: -1
+d01
+  rotate: true
+  xy: 0, 23
+  size: 76, 82
+  orig: 131, 133
+  offset: 24, 17
+  index: -1
+d02
+  rotate: false
+  xy: 0, 101
+  size: 96, 93
+  orig: 131, 133
+  offset: 14, 9
+  index: -1
+d03
+  rotate: false
+  xy: 0, 302
+  size: 122, 120
+  orig: 131, 133
+  offset: 6, 5
+  index: -1
+d04
+  rotate: true
+  xy: 0, 196
+  size: 104, 113
+  orig: 131, 133
+  offset: 4, 16
+  index: -1

@@ -1,0 +1,97 @@
+
+tb_sglb_huangg.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dibandeng
+  rotate: false
+  xy: 0, 546
+  size: 551, 472
+  orig: 551, 472
+  offset: 0, 0
+  index: -1
+guangzhuang1
+  rotate: true
+  xy: 0, 146
+  size: 213, 430
+  orig: 213, 430
+  offset: 0, 0
+  index: -1
+hong
+  rotate: false
+  xy: 0, 361
+  size: 507, 183
+  orig: 507, 183
+  offset: 0, 0
+  index: -1
+huangguan
+  rotate: false
+  xy: 553, 614
+  size: 598, 404
+  orig: 598, 404
+  offset: 0, 0
+  index: -1
+jaclpot
+  rotate: false
+  xy: 1153, 790
+  size: 673, 228
+  orig: 673, 228
+  offset: 0, 0
+  index: -1
+jiangchi
+  rotate: false
+  xy: 1153, 690
+  size: 440, 98
+  orig: 440, 98
+  offset: 0, 0
+  index: -1
+jinbi1
+  rotate: false
+  xy: 0, 0
+  size: 58, 27
+  orig: 58, 27
+  offset: 0, 0
+  index: -1
+jinbi2
+  rotate: true
+  xy: 2011, 974
+  size: 44, 36
+  orig: 44, 36
+  offset: 0, 0
+  index: -1
+texiao1
+  rotate: false
+  xy: 1153, 386
+  size: 302, 302
+  orig: 302, 302
+  offset: 0, 0
+  index: -1
+texiao2
+  rotate: true
+  xy: 1828, 760
+  size: 258, 181
+  orig: 258, 181
+  offset: 0, 0
+  index: -1
+texiao3
+  rotate: false
+  xy: 0, 29
+  size: 403, 115
+  orig: 403, 115
+  offset: 0, 0
+  index: -1
+texiao6
+  rotate: true
+  xy: 432, 277
+  size: 82, 21
+  orig: 82, 21
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: false
+  xy: 1595, 700
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1

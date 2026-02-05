@@ -1,0 +1,153 @@
+
+jskgx_lbczhk.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b0
+  rotate: false
+  xy: 0, 143
+  size: 321, 281
+  orig: 321, 281
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 0, 1
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b11
+  rotate: false
+  xy: 0, 1
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b10
+  rotate: false
+  xy: 324, 0
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b20
+  rotate: false
+  xy: 324, 0
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 323, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b12
+  rotate: false
+  xy: 323, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b3
+  rotate: false
+  xy: 485, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b13
+  rotate: false
+  xy: 485, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b4
+  rotate: false
+  xy: 647, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b14
+  rotate: false
+  xy: 647, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b5
+  rotate: false
+  xy: 809, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b15
+  rotate: false
+  xy: 809, 284
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b6
+  rotate: false
+  xy: 162, 1
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b16
+  rotate: false
+  xy: 162, 1
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b7
+  rotate: false
+  xy: 324, 142
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b17
+  rotate: false
+  xy: 324, 142
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b8
+  rotate: false
+  xy: 486, 142
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b18
+  rotate: false
+  xy: 486, 142
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b9
+  rotate: false
+  xy: 648, 142
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b19
+  rotate: false
+  xy: 648, 142
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1

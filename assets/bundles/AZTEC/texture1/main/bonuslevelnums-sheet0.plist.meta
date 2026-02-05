@@ -1,0 +1,64 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "6cbedff5-e2b9-4127-9189-757faf21fed0",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "478a4": {
+      "importer": "sprite-frame",
+      "uuid": "6cbedff5-e2b9-4127-9189-757faf21fed0@478a4",
+      "displayName": "",
+      "id": "478a4",
+      "name": "img_001",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "6cbedff5-e2b9-4127-9189-757faf21fed0",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 122,
+        "height": 125,
+        "rawWidth": 122,
+        "rawHeight": 125,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "7b5864b0-55ae-47ff-955b-261e18d366d8@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "bonuslevelnums-sheet0.png",
+    "format": 2,
+    "textureUuid": "7b5864b0-55ae-47ff-955b-261e18d366d8@6c48a",
+    "uuid": "6cbedff5-e2b9-4127-9189-757faf21fed0"
+  }
+}

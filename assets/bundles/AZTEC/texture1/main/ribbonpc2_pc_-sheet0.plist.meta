@@ -1,0 +1,158 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "86471": {
+      "importer": "sprite-frame",
+      "uuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a@86471",
+      "displayName": "",
+      "id": "86471",
+      "name": "img_003",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 513,
+        "height": 93,
+        "rawWidth": 513,
+        "rawHeight": 93,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "1c2fc556-5692-44e3-8a1f-b58ebac59bf4@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "478a4": {
+      "importer": "sprite-frame",
+      "uuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a@478a4",
+      "displayName": "",
+      "id": "478a4",
+      "name": "img_001",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 513,
+        "height": 93,
+        "rawWidth": 513,
+        "rawHeight": 93,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "1c2fc556-5692-44e3-8a1f-b58ebac59bf4@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0bee6": {
+      "importer": "sprite-frame",
+      "uuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a@0bee6",
+      "displayName": "",
+      "id": "0bee6",
+      "name": "img_002",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 513,
+        "height": 93,
+        "rawWidth": 513,
+        "rawHeight": 93,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "1c2fc556-5692-44e3-8a1f-b58ebac59bf4@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "ribbonpc2_pc_-sheet0.png",
+    "format": 2,
+    "textureUuid": "1c2fc556-5692-44e3-8a1f-b58ebac59bf4@6c48a",
+    "uuid": "cfd1a7ab-1b2d-4cc0-92b6-e0e50512e22a"
+  }
+}

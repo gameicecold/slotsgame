@@ -1,0 +1,76 @@
+
+tb_lbwsj_jqr.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 499, 101
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+bt
+  rotate: false
+  xy: 499, 162
+  size: 172, 79
+  orig: 172, 79
+  offset: 0, 0
+  index: -1
+bt_guang
+  rotate: false
+  xy: 673, 162
+  size: 172, 79
+  orig: 172, 79
+  offset: 0, 0
+  index: -1
+jqr
+  rotate: false
+  xy: 198, 58
+  size: 159, 183
+  orig: 159, 183
+  offset: 0, 0
+  index: -1
+jqr_bg
+  rotate: false
+  xy: 0, 44
+  size: 196, 197
+  orig: 196, 197
+  offset: 0, 0
+  index: -1
+jqr_bg2
+  rotate: false
+  xy: 359, 84
+  size: 138, 157
+  orig: 138, 157
+  offset: 0, 0
+  index: -1
+ls1
+  rotate: false
+  xy: 0, 0
+  size: 26, 42
+  orig: 26, 42
+  offset: 0, 0
+  index: -1
+ls2
+  rotate: false
+  xy: 847, 211
+  size: 37, 30
+  orig: 37, 30
+  offset: 0, 0
+  index: -1
+t1
+  rotate: true
+  xy: 359, 60
+  size: 22, 32
+  orig: 22, 32
+  offset: 0, 0
+  index: -1
+t2
+  rotate: false
+  xy: 630, 131
+  size: 22, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1

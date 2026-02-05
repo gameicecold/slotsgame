@@ -1,0 +1,90 @@
+
+tb_lbbzlb_x2x3x5.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 859, 188
+  size: 153, 64
+  orig: 153, 64
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 0, 78
+  size: 173, 174
+  orig: 173, 174
+  offset: 0, 0
+  index: -1
+a3
+  rotate: false
+  xy: 175, 63
+  size: 145, 37
+  orig: 145, 37
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 0, 0
+  size: 157, 76
+  orig: 157, 76
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 859, 127
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+c1
+  rotate: false
+  xy: 327, 18
+  size: 100, 99
+  orig: 100, 99
+  offset: 0, 0
+  index: -1
+c2
+  rotate: false
+  xy: 175, 102
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 429, 33
+  size: 90, 84
+  orig: 90, 84
+  offset: 0, 0
+  index: -1
+d01
+  rotate: false
+  xy: 327, 119
+  size: 131, 133
+  orig: 131, 133
+  offset: 0, 0
+  index: -1
+d02
+  rotate: false
+  xy: 460, 119
+  size: 131, 133
+  orig: 131, 133
+  offset: 0, 0
+  index: -1
+d03
+  rotate: false
+  xy: 593, 119
+  size: 131, 133
+  orig: 131, 133
+  offset: 0, 0
+  index: -1
+d04
+  rotate: false
+  xy: 726, 119
+  size: 131, 133
+  orig: 131, 133
+  offset: 0, 0
+  index: -1

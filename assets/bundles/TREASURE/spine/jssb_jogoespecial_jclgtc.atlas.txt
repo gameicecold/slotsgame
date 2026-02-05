@@ -1,0 +1,146 @@
+
+jssb_jogoespecial_jclgtc.png
+size: 1947,839
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a01
+  rotate: false
+  xy: 1051, 319
+  size: 884, 279
+  orig: 884, 279
+  offset: 0, 0
+  index: -1
+a01a
+  rotate: true
+  xy: 0, 112
+  size: 727, 66
+  orig: 729, 70
+  offset: 1, 2
+  index: -1
+a02
+  rotate: true
+  xy: 344, 132
+  size: 707, 156
+  orig: 707, 156
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 1684, 70
+  size: 249, 247
+  orig: 256, 255
+  offset: 4, 4
+  index: -1
+b5
+  rotate: false
+  xy: 1428, 63
+  size: 254, 254
+  orig: 256, 256
+  offset: 1, 1
+  index: -1
+c01
+  rotate: false
+  xy: 1051, 0
+  size: 375, 317
+  orig: 380, 319
+  offset: 3, 1
+  index: -1
+c02
+  rotate: true
+  xy: 0, 20
+  size: 90, 122
+  orig: 93, 124
+  offset: 1, 1
+  index: -1
+c03
+  rotate: false
+  xy: 502, 229
+  size: 481, 610
+  orig: 484, 612
+  offset: 1, 1
+  index: -1
+c06
+  rotate: true
+  xy: 68, 129
+  size: 710, 274
+  orig: 712, 276
+  offset: 1, 1
+  index: -1
+c08
+  rotate: false
+  xy: 603, 33
+  size: 194, 194
+  orig: 202, 202
+  offset: 4, 4
+  index: -1
+c08b
+  rotate: false
+  xy: 124, 1
+  size: 81, 126
+  orig: 83, 128
+  offset: 1, 1
+  index: -1
+c08c
+  rotate: true
+  xy: 354, 8
+  size: 43, 74
+  orig: 54, 85
+  offset: 7, 3
+  index: -1
+c09
+  rotate: true
+  xy: 207, 5
+  size: 122, 28
+  orig: 124, 30
+  offset: 1, 1
+  index: -1
+c10
+  rotate: false
+  xy: 985, 600
+  size: 962, 239
+  orig: 962, 239
+  offset: 0, 0
+  index: -1
+d01
+  rotate: true
+  xy: 0, 8
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1
+d1
+  rotate: false
+  xy: 354, 53
+  size: 247, 77
+  orig: 255, 85
+  offset: 4, 4
+  index: -1
+d2
+  rotate: false
+  xy: 799, 14
+  size: 250, 57
+  orig: 258, 65
+  offset: 4, 4
+  index: -1
+e02
+  rotate: false
+  xy: 430, 12
+  size: 62, 39
+  orig: 68, 46
+  offset: 3, 3
+  index: -1
+f01
+  rotate: false
+  xy: 799, 73
+  size: 153, 154
+  orig: 180, 180
+  offset: 16, 14
+  index: -1
+h01
+  rotate: false
+  xy: 237, 11
+  size: 115, 116
+  orig: 140, 140
+  offset: 13, 11
+  index: -1

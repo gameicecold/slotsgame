@@ -1,0 +1,158 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "86471": {
+      "importer": "sprite-frame",
+      "uuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea@86471",
+      "displayName": "",
+      "id": "86471",
+      "name": "img_003",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 285,
+        "width": 1781,
+        "height": 284,
+        "rawWidth": 1781,
+        "rawHeight": 284,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "77d19aad-ec8d-4f70-822c-5d1fd185f1fe@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "478a4": {
+      "importer": "sprite-frame",
+      "uuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea@478a4",
+      "displayName": "",
+      "id": "478a4",
+      "name": "img_001",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 571,
+        "width": 1574,
+        "height": 282,
+        "rawWidth": 1574,
+        "rawHeight": 282,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "77d19aad-ec8d-4f70-822c-5d1fd185f1fe@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0bee6": {
+      "importer": "sprite-frame",
+      "uuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea@0bee6",
+      "displayName": "",
+      "id": "0bee6",
+      "name": "img_002",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 1962,
+        "height": 282,
+        "rawWidth": 1962,
+        "rawHeight": 282,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "77d19aad-ec8d-4f70-822c-5d1fd185f1fe@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "bigwinsentence_en_us_-sheet0.png",
+    "format": 2,
+    "textureUuid": "77d19aad-ec8d-4f70-822c-5d1fd185f1fe@6c48a",
+    "uuid": "2c35e5dd-6218-4fd9-aad7-2b00a3751fea"
+  }
+}

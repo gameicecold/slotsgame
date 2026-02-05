@@ -1,0 +1,112 @@
+{
+  "__version__": "1.0.1",
+  "builder": {
+    "common": {
+      "polyfills": {
+        "asyncFunctions": true,
+        "coreJs": false
+      },
+      "buildPath": "project://build",
+      "outputName": "web-mobile-001",
+      "mainBundleCompressionType": "merge_all_json",
+      "platform": "web-mobile",
+      "name": "z9slots",
+      "mainBundleIsRemote": false,
+      "useBuiltinServer": false,
+      "md5Cache": true,
+      "sourceMaps": false,
+      "debug": true,
+      "skipCompressTexture": false,
+      "useSplashScreen": true,
+      "scenes": [
+        {
+          "url": "db://assets/bundles/AZTEC/Aztec.scene",
+          "uuid": "5d611247-a2c0-4ad1-90a4-81c6b2cd19c8",
+          "bundle": "db://assets/bundles/AZTEC"
+        },
+        {
+          "url": "db://assets/bundles/CRASH/crash.scene",
+          "uuid": "94c7fa2d-a2d7-4260-a721-66fe05dc552e",
+          "bundle": "db://assets/bundles/CRASH"
+        },
+        {
+          "url": "db://assets/bundles/FOOTBALL/FootBall.scene",
+          "uuid": "81c2f85d-a363-46b2-89d2-00d950e12a23",
+          "bundle": "db://assets/bundles/FOOTBALL"
+        },
+        {
+          "url": "db://assets/bundles/FRUIT9X/Fruit9x.scene",
+          "uuid": "62f8c544-ea62-429b-96bd-eb5e20c24798",
+          "bundle": "db://assets/bundles/FRUIT9X"
+        },
+        {
+          "url": "db://assets/bundles/FRUITSL/FruitSL.scene",
+          "uuid": "3b85ca4a-88b2-4e3e-9ccc-b0817a1a917b",
+          "bundle": "db://assets/bundles/FRUITSL"
+        },
+        {
+          "url": "db://assets/bundles/GOLDCOW/GoldCow.scene",
+          "uuid": "93a64608-1ccb-4400-a0d1-95dc436a83bf",
+          "bundle": "db://assets/bundles/GOLDCOW"
+        },
+        {
+          "url": "db://assets/bundles/GOLDTIGER/GoldTiger.scene",
+          "uuid": "32ec0b44-cc64-4985-9000-c9a463404600",
+          "bundle": "db://assets/bundles/GOLDTIGER"
+        },
+        {
+          "url": "db://assets/bundles/HALLOWEEN/Halloween.scene",
+          "uuid": "a37e34d3-4cac-452e-acee-ae90a848c632",
+          "bundle": "db://assets/bundles/HALLOWEEN"
+        },
+        {
+          "url": "db://assets/bundles/OLYMPUS/Olympus.scene",
+          "uuid": "1149a589-413b-46e2-a542-553e2d972f60",
+          "bundle": "db://assets/bundles/OLYMPUS"
+        },
+        {
+          "url": "db://assets/bundles/TREASURE/Treasure.scene",
+          "uuid": "daca321b-6b73-43c5-9970-d32cf9c08660",
+          "bundle": "db://assets/bundles/TREASURE"
+        },
+        {
+          "url": "db://assets/Scene/Client/LogonLayer.scene",
+          "uuid": "4f980b80-fbbb-421f-833f-5063f1a20bb1"
+        },
+        {
+          "url": "db://assets/bundles/FruitSlot/prefabs/SlotScene.scene",
+          "uuid": "aebc8cc2-01fc-467f-a219-0791a6417713",
+          "bundle": "db://assets/bundles/FruitSlot"
+        },
+        {
+          "url": "db://assets/bundles/Hall/prefabs/Hall.scene",
+          "uuid": "2a2afc49-1f8a-4646-acce-c767fd5f622b",
+          "bundle": "db://assets/bundles/Hall"
+        }
+      ]
+    },
+    "options": {
+      "web-mobile": {
+        "orientation": "landscape",
+        "embedWebDebugger": false,
+        "cullEngineAsmJsModule": false,
+        "__version__": "1.0.1"
+      }
+    },
+    "taskOptionsMap": {
+      "1715138215170": {
+        "orientation": "landscape",
+        "embedWebDebugger": false,
+        "cullEngineAsmJsModule": false,
+        "__version__": "1.0.1"
+      },
+      "1749990114663": {
+        "orientation": "landscape",
+        "embedWebDebugger": false,
+        "cullEngineAsmJsModule": false,
+        "__version__": "1.0.1"
+      }
+    },
+    "__version__": "1.3.7"
+  }
+}

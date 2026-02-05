@@ -1,0 +1,68 @@
+indicator_SkeletonData.png
+size: 1721,234
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fire/fire_00000
+  rotate: false
+  xy: 2,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00002
+  rotate: false
+  xy: 193,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00004
+  rotate: false
+  xy: 384,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00006
+  rotate: false
+  xy: 575,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00008
+  rotate: false
+  xy: 766,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00010
+  rotate: false
+  xy: 957,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00012
+  rotate: false
+  xy: 1148,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00014
+  rotate: false
+  xy: 1339,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1
+fire/fire_00015
+  rotate: false
+  xy: 1530,2
+  size: 189,230
+  orig: 189,230
+  offset: 0,0
+  index: -1

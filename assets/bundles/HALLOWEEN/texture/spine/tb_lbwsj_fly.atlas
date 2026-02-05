@@ -1,0 +1,62 @@
+
+tb_lbwsj_fly.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 240, 23
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+bf
+  rotate: true
+  xy: 240, 0
+  size: 21, 27
+  orig: 21, 27
+  offset: 0, 0
+  index: -1
+bf_1
+  rotate: false
+  xy: 771, 169
+  size: 34, 69
+  orig: 34, 69
+  offset: 0, 0
+  index: -1
+bf_2
+  rotate: false
+  xy: 371, 48
+  size: 63, 34
+  orig: 63, 34
+  offset: 0, 0
+  index: -1
+fly_nw
+  rotate: false
+  xy: 240, 84
+  size: 196, 154
+  orig: 196, 154
+  offset: 0, 0
+  index: -1
+moon
+  rotate: false
+  xy: 609, 78
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+moon2
+  rotate: true
+  xy: 438, 76
+  size: 162, 169
+  orig: 162, 169
+  offset: 0, 0
+  index: -1
+moon_guang
+  rotate: false
+  xy: 0, 0
+  size: 238, 238
+  orig: 238, 238
+  offset: 0, 0
+  index: -1

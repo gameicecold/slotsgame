@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>frames</key>
+		<dict>
+			<key>s_02_blurred.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{0,2},{340,443}}</string>
+				<key>offset</key>
+				<string>{3,4}</string>
+				<key>rotated</key>
+				<false/>
+				<key>sourceColorRect</key>
+				<string>{{0,2},{340,443}}</string>
+				<key>sourceSize</key>
+				<string>{499,450}</string>
+			</dict>
+			<key>s_02_normal.png</key>
+			<dict>
+				<key>frame</key>
+				<string>{{342,75},{341,370}}</string>
+				<key>offset</key>
+				<string>{2,2}</string>
+				<key>rotated</key>
+				<false/>
+				<key>sourceColorRect</key>
+				<string>{{342,75},{341,370}}</string>
+				<key>sourceSize</key>
+				<string>{499,423}</string>
+			</dict>
+		</dict>
+		<key>metadata</key>
+		<dict>
+			<key>format</key>
+			<integer>2</integer>
+			<key>realTextureFileName</key>
+			<string>slot_08.png</string>
+			<key>size</key>
+			<string>{685,445}</string>
+			<key>smartupdate</key>
+			<string>$TexturePacker:SmartUpdate : 8d6a3b5c6f98d0eff99dd6242c8d6db7$</string>
+			<key>textureFileName</key>
+			<string>slot_08.png</string>
+		</dict>
+	</dict>
+</plist>

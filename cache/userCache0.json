@@ -1,0 +1,105 @@
+{
+  "version": "1.0.0.0",
+  "serverIP": "http://192.168.0.104:9945/hotupdate/",
+  "historyIps": [
+    "http://192.168.0.104:9945/hotupdate"
+  ],
+  "historySelectedUrl": "http://192.168.0.104:9945/hotupdate",
+  "buildDir": "F:\\2025\\client_test_niri\\android-002\\data",
+  "bundles": {
+    "Hall": {
+      "id": "3",
+      "name": "Hall",
+      "dir": "Hall",
+      "version": "1.0.0.0",
+      "includeApk": true
+    },
+    "AndarBahar": {
+      "id": "1",
+      "name": "AndarBahar",
+      "dir": "AndarBahar",
+      "version": "1.0.0.0",
+      "includeApk": true
+    },
+    "teenpatti": {
+      "id": "5",
+      "name": "teenpatti",
+      "dir": "teenpatti",
+      "version": "1.0.0.0",
+      "includeApk": true
+    },
+    "Rummy": {
+      "id": "4",
+      "name": "Rummy",
+      "dir": "Rummy",
+      "version": "1.0.0.0",
+      "includeApk": true
+    },
+    "FruitSlot": {
+      "id": "2",
+      "name": "FruitSlot",
+      "dir": "FruitSlot",
+      "version": "1.0.0.0",
+      "includeApk": true
+    },
+    "AZTEC": {
+      "id": "6",
+      "name": "AZTEC",
+      "dir": "AZTEC",
+      "version": "1.0.0.9",
+      "includeApk": true
+    },
+    "GOLDCOW": {
+      "id": "7",
+      "name": "GOLDCOW",
+      "dir": "GOLDCOW",
+      "version": "1.0.0.9",
+      "includeApk": true
+    },
+    "GOLDTIGER": {
+      "id": "8",
+      "name": "GOLDTIGER",
+      "dir": "GOLDTIGER",
+      "version": "1.0.0.9",
+      "includeApk": true
+    },
+    "HALLOWEEN": {
+      "id": "9",
+      "name": "HALLOWEEN",
+      "dir": "HALLOWEEN",
+      "version": "1.0.0.9",
+      "includeApk": true
+    },
+    "OLYMPUS": {
+      "id": "10",
+      "name": "OLYMPUS",
+      "dir": "OLYMPUS",
+      "version": "1.0.0.9",
+      "includeApk": true
+    },
+    "FRUIT9X": {
+      "id": "11",
+      "name": "FRUIT9X",
+      "dir": "FRUIT9X",
+      "version": "1.0.0.0",
+      "includeApk": true
+    },
+    "FRUITSL": {
+      "id": "12",
+      "name": "FRUITSL",
+      "dir": "FRUITSL",
+      "version": "1.0.0.2",
+      "includeApk": true
+    }
+  },
+  "remoteUrl": "-",
+  "remoteBundleUrls": {
+    "Hall": "-",
+    "AndarBahar": "-",
+    "teenpatti": "-",
+    "Rummy": "-",
+    "FruitSlot": "-"
+  },
+  "remoteDir": "",
+  "isBackUps": true
+}

@@ -1,0 +1,91 @@
+{
+  "__version__": "3.0.7",
+  "builder": {
+    "taskOptionsMap": {
+      "1715138215170": {
+        "configID": "ae3357",
+        "services": []
+      },
+      "1716952022088": {
+        "configID": "ae3357",
+        "services": []
+      },
+      "1719831497481": {
+        "configID": "ae3357",
+        "services": []
+      },
+      "1715138215170}": {
+        "configID": "527e1f",
+        "services": []
+      },
+      "1716952022088}": {
+        "configID": "527e1f",
+        "services": []
+      },
+      "1719831497481}": {
+        "configID": "527e1f",
+        "services": []
+      },
+      "1749113016755": {
+        "configID": "ae3357",
+        "services": [],
+        "__version__": "3.0.7"
+      },
+      "1749990114663": {
+        "configID": "ae3357",
+        "services": [],
+        "__version__": "3.0.7"
+      },
+      "1751521965470": {
+        "configID": "ae3357",
+        "services": [],
+        "__version__": "3.0.7"
+      },
+      "1751725642463": {
+        "configID": "ae3357",
+        "services": [],
+        "__version__": "3.0.7"
+      },
+      "1751804655736": {
+        "configID": "ae3357",
+        "services": [],
+        "__version__": "3.0.7"
+      },
+      "1751808199060": {
+        "configID": "ae3357",
+        "services": [],
+        "__version__": "3.0.7"
+      },
+      "1751893166672": {
+        "configID": "ae3357",
+        "services": []
+      },
+      "1752139072844": {
+        "configID": "de9ed8",
+        "services": [],
+        "__version__": "3.0.7"
+      }
+    },
+    "__version__": "1.3.7",
+    "options": {
+      "web-mobile": {
+        "configID": "ae3357",
+        "services": []
+      },
+      "android": {
+        "configID": "de9ed8",
+        "services": [],
+        "__version__": "3.0.7"
+      },
+      "windows": {
+        "configID": "ae3357",
+        "services": []
+      }
+    }
+  },
+  "builder-options": {
+    "configID": "de9ed8",
+    "services": [],
+    "__version__": "3.0.7"
+  }
+}

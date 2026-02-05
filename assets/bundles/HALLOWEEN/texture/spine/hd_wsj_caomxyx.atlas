@@ -1,0 +1,62 @@
+
+hd_wsj_caomxyx.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 452, 354
+  size: 300, 156
+  orig: 300, 156
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 452, 0
+  size: 157, 200
+  orig: 157, 200
+  offset: 0, 0
+  index: -1
+d1
+  rotate: true
+  xy: 611, 0
+  size: 200, 156
+  orig: 200, 156
+  offset: 0, 0
+  index: -1
+d2
+  rotate: false
+  xy: 906, 410
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+d3
+  rotate: false
+  xy: 754, 360
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+d4
+  rotate: false
+  xy: 0, 60
+  size: 450, 450
+  orig: 450, 450
+  offset: 0, 0
+  index: -1
+d6
+  rotate: false
+  xy: 452, 202
+  size: 243, 150
+  orig: 243, 150
+  offset: 0, 0
+  index: -1
+x99
+  rotate: false
+  xy: 0, 53
+  size: 10, 5
+  orig: 10, 5
+  offset: 0, 0
+  index: -1

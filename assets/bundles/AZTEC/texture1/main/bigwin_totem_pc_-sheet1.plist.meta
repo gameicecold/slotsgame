@@ -1,0 +1,64 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "b1e2a81c-9c59-49d4-acf2-1fe4351f9834",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "478a4": {
+      "importer": "sprite-frame",
+      "uuid": "b1e2a81c-9c59-49d4-acf2-1fe4351f9834@478a4",
+      "displayName": "",
+      "id": "478a4",
+      "name": "img_001",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "b1e2a81c-9c59-49d4-acf2-1fe4351f9834",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 0,
+        "trimY": 0,
+        "width": 432,
+        "height": 481,
+        "rawWidth": 432,
+        "rawHeight": 481,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "5a55eb87-a654-4f5f-a152-f518c18174b6@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "bigwin_totem_pc_-sheet1.png",
+    "format": 2,
+    "textureUuid": "5a55eb87-a654-4f5f-a152-f518c18174b6@6c48a",
+    "uuid": "b1e2a81c-9c59-49d4-acf2-1fe4351f9834"
+  }
+}

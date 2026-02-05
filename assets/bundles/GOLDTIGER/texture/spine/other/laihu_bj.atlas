@@ -1,0 +1,237 @@
+
+laihu_bj.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_f_screen_01
+  rotate: false
+  xy: 2, 638
+  size: 324, 324
+  orig: 324, 324
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_00
+  rotate: false
+  xy: 546, 195
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_01
+  rotate: false
+  xy: 818, 387
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_02
+  rotate: false
+  xy: 1021, 387
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_03
+  rotate: false
+  xy: 1224, 387
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_04
+  rotate: false
+  xy: 1427, 387
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_05
+  rotate: false
+  xy: 1630, 387
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_06
+  rotate: false
+  xy: 274, 3
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_07
+  rotate: false
+  xy: 749, 194
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_08
+  rotate: false
+  xy: 952, 194
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_09
+  rotate: false
+  xy: 1155, 194
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_10
+  rotate: false
+  xy: 1358, 194
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_11
+  rotate: false
+  xy: 680, 3
+  size: 201, 189
+  orig: 201, 189
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_12
+  rotate: false
+  xy: 1561, 194
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/respin_vfx_r_add_13
+  rotate: false
+  xy: 477, 2
+  size: 201, 191
+  orig: 201, 191
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_00
+  rotate: false
+  xy: 328, 772
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_01
+  rotate: false
+  xy: 2, 254
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_02
+  rotate: false
+  xy: 600, 772
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_03
+  rotate: false
+  xy: 2, 62
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_04
+  rotate: false
+  xy: 872, 772
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_05
+  rotate: false
+  xy: 1144, 772
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_06
+  rotate: false
+  xy: 1416, 772
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_07
+  rotate: false
+  xy: 1688, 772
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_08
+  rotate: false
+  xy: 328, 580
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_09
+  rotate: false
+  xy: 600, 580
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_10
+  rotate: false
+  xy: 872, 580
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_11
+  rotate: false
+  xy: 1144, 580
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_12
+  rotate: false
+  xy: 1416, 580
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_13
+  rotate: false
+  xy: 1688, 580
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_14
+  rotate: false
+  xy: 274, 388
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_15
+  rotate: false
+  xy: 274, 196
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_16
+  rotate: false
+  xy: 546, 388
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1
+xulie/shangsheng_lizi_17
+  rotate: false
+  xy: 2, 446
+  size: 270, 190
+  orig: 270, 190
+  offset: 0, 0
+  index: -1

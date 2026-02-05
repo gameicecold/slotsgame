@@ -1,0 +1,159 @@
+S02_SkeletonData.png
+size: 1806,652
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Eye_ball_L
+  rotate: false
+  xy: 299,68
+  size: 25,26
+  orig: 25,26
+  offset: 0,0
+  index: -1
+F1 copy
+  rotate: false
+  xy: 998,319
+  size: 319,331
+  orig: 319,331
+  offset: 0,0
+  index: -1
+Layer 134
+  rotate: true
+  xy: 299,232
+  size: 418,208
+  orig: 418,208
+  offset: 0,0
+  index: -1
+Layer 135
+  rotate: true
+  xy: 509,234
+  size: 416,206
+  orig: 416,206
+  offset: 0,0
+  index: -1
+Layer 136
+  rotate: true
+  xy: 2,2
+  size: 56,33
+  orig: 56,33
+  offset: 0,0
+  index: -1
+Layer 147 copy 31
+  rotate: true
+  xy: 299,96
+  size: 134,143
+  orig: 134,143
+  offset: 0,0
+  index: -1
+N
+  rotate: true
+  xy: 2,60
+  size: 590,295
+  orig: 590,295
+  offset: 0,0
+  index: -1
+NECK
+  rotate: true
+  xy: 1319,450
+  size: 200,180
+  orig: 200,180
+  offset: 0,0
+  index: -1
+N_Cloth
+  rotate: false
+  xy: 455,22
+  size: 418,208
+  orig: 418,208
+  offset: 0,0
+  index: -1
+N_L
+  rotate: true
+  xy: 1319,360
+  size: 88,81
+  orig: 88,81
+  offset: 0,0
+  index: -1
+N_R
+  rotate: false
+  xy: 1402,369
+  size: 81,79
+  orig: 81,79
+  offset: 0,0
+  index: -1
+back
+  rotate: false
+  xy: 955,17
+  size: 252,267
+  orig: 252,267
+  offset: 0,0
+  index: -1
+eye fullclose_01
+  rotate: false
+  xy: 73,8
+  size: 189,50
+  orig: 189,50
+  offset: 0,0
+  index: -1
+eye half close_01
+  rotate: false
+  xy: 264,8
+  size: 189,50
+  orig: 189,50
+  offset: 0,0
+  index: -1
+eye_ball_R
+  rotate: true
+  xy: 326,68
+  size: 26,24
+  orig: 26,24
+  offset: 0,0
+  index: -1
+eyeball
+  rotate: true
+  xy: 37,5
+  size: 53,34
+  orig: 53,34
+  offset: 0,0
+  index: -1
+face
+  rotate: false
+  xy: 717,286
+  size: 279,364
+  orig: 279,364
+  offset: 0,0
+  index: -1
+hat_L
+  rotate: false
+  xy: 1209,9
+  size: 291,308
+  orig: 291,308
+  offset: 0,0
+  index: -1
+hat_R
+  rotate: true
+  xy: 1502,355
+  size: 295,302
+  orig: 295,302
+  offset: 0,0
+  index: -1
+light_01
+  rotate: false
+  xy: 875,3
+  size: 38,281
+  orig: 38,281
+  offset: 0,0
+  index: -1
+light_02
+  rotate: false
+  xy: 915,3
+  size: 38,281
+  orig: 38,281
+  offset: 0,0
+  index: -1
+shadow
+  rotate: false
+  xy: 1502,46
+  size: 290,307
+  orig: 290,307
+  offset: 0,0
+  index: -1

@@ -1,0 +1,175 @@
+{
+  "__version__": "1.0.1",
+  "builder": {
+    "taskOptionsMap": {
+      "1715138215170": {
+        "defaultLanguage": "en-IN",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          },
+          "en-IN": {
+            "locale": "en-IN",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt"
+      },
+      "1749113016755": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          },
+          "en-IN": {
+            "locale": "en-IN",
+            "value": false
+          }
+        },
+        "fallbackLanguage": "pt"
+      },
+      "1749990114663": {
+        "defaultLanguage": "en-IN",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          },
+          "en-IN": {
+            "locale": "en-IN",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt",
+        "__version__": "1.0.1"
+      },
+      "1719831497481": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt"
+      },
+      "1716952022088": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt"
+      },
+      "1751521965470": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt",
+        "__version__": "1.0.1"
+      },
+      "1751725642463": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt",
+        "__version__": "1.0.1"
+      },
+      "1751804655736": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt",
+        "__version__": "1.0.1"
+      },
+      "1751808199060": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt",
+        "__version__": "1.0.1"
+      },
+      "1751893166672": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt"
+      },
+      "1752139072844": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt",
+        "__version__": "1.0.1"
+      }
+    },
+    "__version__": "1.3.7",
+    "options": {
+      "web-mobile": {
+        "defaultLanguage": "en-IN",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          },
+          "en-IN": {
+            "locale": "en-IN",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt"
+      },
+      "android": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt"
+      },
+      "windows": {
+        "defaultLanguage": "pt",
+        "targetLanguageMap": {
+          "pt": {
+            "locale": "pt",
+            "value": true
+          }
+        },
+        "fallbackLanguage": "pt"
+      }
+    }
+  },
+  "EditorConfig": {
+    "currentPreview": "en-IN"
+  }
+}

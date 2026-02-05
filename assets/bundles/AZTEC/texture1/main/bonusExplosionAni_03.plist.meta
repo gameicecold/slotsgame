@@ -1,0 +1,252 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "3b7a2282-327a-4559-97ce-b9b696f202ac",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "a7a9d": {
+      "importer": "sprite-frame",
+      "uuid": "3b7a2282-327a-4559-97ce-b9b696f202ac@a7a9d",
+      "displayName": "",
+      "id": "a7a9d",
+      "name": "img_115_0_19",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "3b7a2282-327a-4559-97ce-b9b696f202ac",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 652,
+        "height": 611,
+        "rawWidth": 652,
+        "rawHeight": 611,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "e870e324-51e3-4ba1-a20b-e3c9b9f78d65@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b39e": {
+      "importer": "sprite-frame",
+      "uuid": "3b7a2282-327a-4559-97ce-b9b696f202ac@0b39e",
+      "displayName": "",
+      "id": "0b39e",
+      "name": "img_115_0_20",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "3b7a2282-327a-4559-97ce-b9b696f202ac",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 554,
+        "trimY": 650,
+        "width": 609,
+        "height": 575,
+        "rawWidth": 609,
+        "rawHeight": 575,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "e870e324-51e3-4ba1-a20b-e3c9b9f78d65@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f468f": {
+      "importer": "sprite-frame",
+      "uuid": "3b7a2282-327a-4559-97ce-b9b696f202ac@f468f",
+      "displayName": "",
+      "id": "f468f",
+      "name": "img_115_0_21",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "3b7a2282-327a-4559-97ce-b9b696f202ac",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 1,
+        "trimY": 614,
+        "width": 644,
+        "height": 551,
+        "rawWidth": 644,
+        "rawHeight": 551,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "e870e324-51e3-4ba1-a20b-e3c9b9f78d65@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "af85d": {
+      "importer": "sprite-frame",
+      "uuid": "3b7a2282-327a-4559-97ce-b9b696f202ac@af85d",
+      "displayName": "",
+      "id": "af85d",
+      "name": "img_115_0_22",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "3b7a2282-327a-4559-97ce-b9b696f202ac",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": true,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 655,
+        "trimY": 1,
+        "width": 647,
+        "height": 546,
+        "rawWidth": 647,
+        "rawHeight": 546,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "e870e324-51e3-4ba1-a20b-e3c9b9f78d65@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07e15": {
+      "importer": "sprite-frame",
+      "uuid": "3b7a2282-327a-4559-97ce-b9b696f202ac@07e15",
+      "displayName": "",
+      "id": "07e15",
+      "name": "img_115_0_23",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "3b7a2282-327a-4559-97ce-b9b696f202ac",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0.5,
+        "offsetY": -0.5,
+        "trimX": 554,
+        "trimY": 614,
+        "width": 3,
+        "height": 3,
+        "rawWidth": 2,
+        "rawHeight": 2,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "e870e324-51e3-4ba1-a20b-e3c9b9f78d65@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "bonusExplosionAni_03.png",
+    "format": 3,
+    "textureUuid": "e870e324-51e3-4ba1-a20b-e3c9b9f78d65@6c48a",
+    "uuid": "3b7a2282-327a-4559-97ce-b9b696f202ac"
+  }
+}

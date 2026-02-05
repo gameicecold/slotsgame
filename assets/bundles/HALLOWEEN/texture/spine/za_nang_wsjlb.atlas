@@ -1,0 +1,160 @@
+
+za_nang_wsjlb.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0
+  rotate: false
+  xy: 417, 31
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+a2
+  rotate: true
+  xy: 519, 35
+  size: 96, 73
+  orig: 96, 73
+  offset: 0, 0
+  index: -1
+a2b
+  rotate: false
+  xy: 0, 292
+  size: 244, 212
+  orig: 244, 212
+  offset: 0, 0
+  index: -1
+a2c
+  rotate: false
+  xy: 0, 78
+  size: 244, 212
+  orig: 244, 212
+  offset: 0, 0
+  index: -1
+a4
+  rotate: false
+  xy: 246, 76
+  size: 169, 55
+  orig: 169, 55
+  offset: 0, 0
+  index: -1
+a4b
+  rotate: false
+  xy: 850, 207
+  size: 169, 55
+  orig: 169, 55
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 0, 0
+  size: 157, 76
+  orig: 157, 76
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 850, 146
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+c1
+  rotate: false
+  xy: 246, 385
+  size: 161, 119
+  orig: 161, 119
+  offset: 0, 0
+  index: -1
+e01
+  rotate: false
+  xy: 409, 385
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+e02
+  rotate: false
+  xy: 562, 385
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+e03
+  rotate: false
+  xy: 715, 385
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+e04
+  rotate: false
+  xy: 693, 264
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+e05
+  rotate: false
+  xy: 868, 385
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+e06
+  rotate: false
+  xy: 846, 264
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+e07
+  rotate: false
+  xy: 544, 138
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+e08
+  rotate: false
+  xy: 697, 143
+  size: 151, 119
+  orig: 151, 119
+  offset: 0, 0
+  index: -1
+f01
+  rotate: false
+  xy: 246, 259
+  size: 147, 124
+  orig: 147, 124
+  offset: 0, 0
+  index: -1
+f02
+  rotate: false
+  xy: 246, 133
+  size: 147, 124
+  orig: 147, 124
+  offset: 0, 0
+  index: -1
+f03
+  rotate: false
+  xy: 395, 259
+  size: 147, 124
+  orig: 147, 124
+  offset: 0, 0
+  index: -1
+f04
+  rotate: false
+  xy: 395, 133
+  size: 147, 124
+  orig: 147, 124
+  offset: 0, 0
+  index: -1
+f05
+  rotate: false
+  xy: 544, 259
+  size: 147, 124
+  orig: 147, 124
+  offset: 0, 0
+  index: -1

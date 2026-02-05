@@ -1,0 +1,68 @@
+S08_SkeletonData.png
+size: 1727,928
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+drop
+  rotate: false
+  xy: 678,251
+  size: 98,116
+  orig: 98,116
+  offset: 0,0
+  index: -1
+drop_2
+  rotate: false
+  xy: 778,251
+  size: 98,116
+  orig: 98,116
+  offset: 0,0
+  index: -1
+drum_particles
+  rotate: true
+  xy: 678,369
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+leaf
+  rotate: true
+  xy: 421,82
+  size: 152,363
+  orig: 152,363
+  offset: 0,0
+  index: -1
+leaf_glow
+  rotate: true
+  xy: 2,27
+  size: 207,417
+  orig: 207,417
+  offset: 0,0
+  index: -1
+leaf_shadow
+  rotate: true
+  xy: 421,12
+  size: 68,268
+  orig: 68,268
+  offset: 0,0
+  index: -1
+lemon
+  rotate: true
+  xy: 1180,2
+  size: 455,545
+  orig: 455,545
+  offset: 0,0
+  index: -1
+lemon_glow
+  rotate: true
+  xy: 1180,459
+  size: 467,536
+  orig: 467,536
+  offset: 0,0
+  index: -1
+lemon_rays
+  rotate: false
+  xy: 2,236
+  size: 674,690
+  orig: 674,690
+  offset: 0,0
+  index: -1

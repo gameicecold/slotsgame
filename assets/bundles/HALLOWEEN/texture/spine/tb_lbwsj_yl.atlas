@@ -1,0 +1,41 @@
+
+tb_lbwsj_yl.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 829, 169
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+yl
+  rotate: false
+  xy: 438, 39
+  size: 230, 189
+  orig: 230, 189
+  offset: 0, 0
+  index: -1
+yl_bg
+  rotate: false
+  xy: 230, 10
+  size: 206, 218
+  orig: 206, 218
+  offset: 0, 0
+  index: -1
+yl_bg2
+  rotate: false
+  xy: 670, 67
+  size: 157, 161
+  orig: 157, 161
+  offset: 0, 0
+  index: -1
+yl_bg_guang
+  rotate: false
+  xy: 0, 0
+  size: 228, 228
+  orig: 228, 228
+  offset: 0, 0
+  index: -1

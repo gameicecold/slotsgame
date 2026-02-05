@@ -1,0 +1,20 @@
+
+tb_sglb_mangg.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 0, 0
+  size: 142, 125
+  orig: 142, 125
+  offset: 0, 0
+  index: -1
+mangguo
+  rotate: true
+  xy: 144, 11
+  size: 114, 97
+  orig: 114, 97
+  offset: 0, 0
+  index: -1

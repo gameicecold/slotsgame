@@ -1,0 +1,135 @@
+{
+"skeleton": {
+	"hash": "eJwYkyFXgbYkEBDYYnej/vva9yg",
+	"spine": "3.7.94",
+	"width": 130,
+	"height": 130,
+	"fps": 24,
+	"images": "D:\\2024外包\\loading",
+	"audio": "D:\\2024外包\\loading"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "loaing01", "parent": "root", "x": -4.7, "y": 5.49 }
+],
+"slots": [
+	{ "name": "loaing01", "bone": "loaing01", "attachment": "loaing01" },
+	{ "name": "gold_1", "bone": "root", "attachment": "gold_1" },
+	{ "name": "gold_2", "bone": "root" },
+	{ "name": "gold_3", "bone": "root" },
+	{ "name": "gold_4", "bone": "root" },
+	{ "name": "gold_5", "bone": "root" },
+	{ "name": "gold_6", "bone": "root" },
+	{ "name": "gold_7", "bone": "root" },
+	{ "name": "gold_8", "bone": "root" },
+	{ "name": "gold_9", "bone": "root" }
+],
+"skins": {
+	"default": {
+		"gold_1": {
+			"gold_1": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_2": {
+			"gold_2": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_3": {
+			"gold_3": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_4": {
+			"gold_4": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_5": {
+			"gold_5": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_6": {
+			"gold_6": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_7": {
+			"gold_7": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_8": {
+			"gold_8": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"gold_9": {
+			"gold_9": { "scaleX": 0.8, "scaleY": 0.8, "width": 68, "height": 70 }
+		},
+		"loaing01": {
+			"loaing01": { "x": 1.32, "y": -0.65, "width": 130, "height": 130 }
+		}
+	}
+},
+"animations": {
+	"newAnimation": {
+		"slots": {
+			"gold_1": {
+				"attachment": [
+					{ "time": 0.2083, "name": null },
+					{ "time": 1.875, "name": "gold_1" }
+				]
+			},
+			"gold_2": {
+				"attachment": [
+					{ "time": 0.2083, "name": "gold_2" },
+					{ "time": 0.4167, "name": null }
+				]
+			},
+			"gold_3": {
+				"attachment": [
+					{ "time": 0.4167, "name": "gold_3" },
+					{ "time": 0.625, "name": null }
+				]
+			},
+			"gold_4": {
+				"attachment": [
+					{ "time": 0.625, "name": "gold_4" },
+					{ "time": 0.8333, "name": null }
+				]
+			},
+			"gold_5": {
+				"attachment": [
+					{ "time": 0.8333, "name": "gold_5" },
+					{ "time": 1.0417, "name": null }
+				]
+			},
+			"gold_6": {
+				"attachment": [
+					{ "time": 1.0417, "name": "gold_6" },
+					{ "time": 1.25, "name": null }
+				]
+			},
+			"gold_7": {
+				"attachment": [
+					{ "time": 1.25, "name": "gold_7" },
+					{ "time": 1.4583, "name": null }
+				]
+			},
+			"gold_8": {
+				"attachment": [
+					{ "time": 1.4583, "name": "gold_8" },
+					{ "time": 1.6667, "name": null }
+				]
+			},
+			"gold_9": {
+				"attachment": [
+					{ "time": 1.6667, "name": "gold_9" },
+					{ "time": 1.875, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"loaing01": {
+				"rotate": [
+					{ "time": 0, "angle": 0 },
+					{ "time": 0.9583, "angle": 180 },
+					{ "time": 1.875, "angle": 0 }
+				],
+				"translate": [
+					{ "time": 0, "x": 0, "y": 0 },
+					{ "time": 0.9583, "x": 8.06, "y": -8.54 },
+					{ "time": 1.875, "x": 0, "y": 0 }
+				]
+			}
+		}
+	}
+}
+}

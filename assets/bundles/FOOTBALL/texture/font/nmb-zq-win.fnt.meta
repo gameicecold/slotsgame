@@ -1,0 +1,198 @@
+{
+  "ver": "1.0.6",
+  "importer": "bitmap-font",
+  "imported": true,
+  "uuid": "1775174a-2753-49aa-8b4e-acc64a7a8471",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "_fntConfig": {
+      "commonHeight": 25,
+      "fontSize": 35,
+      "atlasName": "nmb-zq-win.png",
+      "fontDefDictionary": {
+        "9": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 0
+        },
+        "32": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 0
+        },
+        "36": {
+          "rect": {
+            "x": 0,
+            "y": 61,
+            "width": 21,
+            "height": 33
+          },
+          "xOffset": 0,
+          "yOffset": -6,
+          "xAdvance": 23
+        },
+        "46": {
+          "rect": {
+            "x": 34,
+            "y": 32,
+            "width": 8,
+            "height": 9
+          },
+          "xOffset": 0,
+          "yOffset": 16,
+          "xAdvance": 10
+        },
+        "48": {
+          "rect": {
+            "x": 44,
+            "y": 95,
+            "width": 20,
+            "height": 31
+          },
+          "xOffset": 0,
+          "yOffset": -5,
+          "xAdvance": 22
+        },
+        "49": {
+          "rect": {
+            "x": 65,
+            "y": 30,
+            "width": 14,
+            "height": 29
+          },
+          "xOffset": 0,
+          "yOffset": -4,
+          "xAdvance": 16
+        },
+        "50": {
+          "rect": {
+            "x": 22,
+            "y": 61,
+            "width": 21,
+            "height": 30
+          },
+          "xOffset": 0,
+          "yOffset": -5,
+          "xAdvance": 23
+        },
+        "51": {
+          "rect": {
+            "x": 0,
+            "y": 95,
+            "width": 21,
+            "height": 31
+          },
+          "xOffset": 0,
+          "yOffset": -5,
+          "xAdvance": 23
+        },
+        "52": {
+          "rect": {
+            "x": 0,
+            "y": 31,
+            "width": 22,
+            "height": 29
+          },
+          "xOffset": 0,
+          "yOffset": -4,
+          "xAdvance": 24
+        },
+        "53": {
+          "rect": {
+            "x": 44,
+            "y": 64,
+            "width": 20,
+            "height": 30
+          },
+          "xOffset": 0,
+          "yOffset": -4,
+          "xAdvance": 22
+        },
+        "54": {
+          "rect": {
+            "x": 24,
+            "y": 0,
+            "width": 21,
+            "height": 31
+          },
+          "xOffset": 0,
+          "yOffset": -5,
+          "xAdvance": 23
+        },
+        "55": {
+          "rect": {
+            "x": 46,
+            "y": 0,
+            "width": 19,
+            "height": 29
+          },
+          "xOffset": 0,
+          "yOffset": -4,
+          "xAdvance": 21
+        },
+        "56": {
+          "rect": {
+            "x": 44,
+            "y": 32,
+            "width": 20,
+            "height": 31
+          },
+          "xOffset": 0,
+          "yOffset": -5,
+          "xAdvance": 22
+        },
+        "57": {
+          "rect": {
+            "x": 22,
+            "y": 92,
+            "width": 21,
+            "height": 31
+          },
+          "xOffset": 0,
+          "yOffset": -5,
+          "xAdvance": 23
+        },
+        "59": {
+          "rect": {
+            "x": 23,
+            "y": 32,
+            "width": 10,
+            "height": 27
+          },
+          "xOffset": 0,
+          "yOffset": 2,
+          "xAdvance": 12
+        },
+        "82": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 23,
+            "height": 30
+          },
+          "xOffset": 0,
+          "yOffset": -5,
+          "xAdvance": 25
+        }
+      },
+      "kerningDict": {}
+    },
+    "fontSize": 35,
+    "textureUuid": "16deab2f-51dc-4094-a400-ae009ae73175"
+  }
+}

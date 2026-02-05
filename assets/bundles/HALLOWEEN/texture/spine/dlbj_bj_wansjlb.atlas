@@ -1,0 +1,75 @@
+dlbj_bj_wansjlb.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chibang1
+  rotate: false
+  xy: 82, 26
+  size: 70, 50
+  orig: 70, 50
+  offset: 0, 0
+  index: -1
+chibang2
+  rotate: false
+  xy: 154, 29
+  size: 70, 47
+  orig: 70, 47
+  offset: 0, 0
+  index: -1
+guang1
+  rotate: true
+  xy: 1709, 155
+  size: 89, 117
+  orig: 89, 117
+  offset: 0, 0
+  index: -1
+guang4
+  rotate: false
+  xy: 1339, 119
+  size: 131, 125
+  orig: 131, 125
+  offset: 0, 0
+  index: -1
+gui1
+  rotate: false
+  xy: 0, 0
+  size: 80, 76
+  orig: 80, 76
+  offset: 0, 0
+  index: -1
+gui2
+  rotate: false
+  xy: 1472, 126
+  size: 118, 118
+  orig: 118, 118
+  offset: 0, 0
+  index: -1
+lazhu
+  rotate: false
+  xy: 1828, 164
+  size: 55, 80
+  orig: 55, 80
+  offset: 0, 0
+  index: -1
+nangua
+  rotate: false
+  xy: 0, 78
+  size: 1337, 166
+  orig: 1337, 166
+  offset: 0, 0
+  index: -1
+nangua2
+  rotate: false
+  xy: 1592, 149
+  size: 115, 95
+  orig: 115, 95
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 1885, 186
+  size: 62, 58
+  orig: 62, 58
+  offset: 0, 0
+  index: -1

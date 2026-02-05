@@ -1,0 +1,132 @@
+
+lbtb_zqsjb_qiu.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a3
+  rotate: false
+  xy: 208, 118
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+a3b
+  rotate: false
+  xy: 338, 133
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1
+a3c
+  rotate: false
+  xy: 0, 41
+  size: 206, 205
+  orig: 206, 205
+  offset: 0, 0
+  index: -1
+b0
+  rotate: false
+  xy: 338, 76
+  size: 151, 55
+  orig: 151, 55
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 73, 5
+  size: 32, 34
+  orig: 32, 34
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 573, 54
+  size: 31, 37
+  orig: 31, 37
+  offset: 0, 0
+  index: -1
+b3
+  rotate: false
+  xy: 573, 93
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+b4
+  rotate: false
+  xy: 40, 0
+  size: 31, 39
+  orig: 31, 39
+  offset: 0, 0
+  index: -1
+b5
+  rotate: false
+  xy: 0, 0
+  size: 38, 39
+  orig: 38, 39
+  offset: 0, 0
+  index: -1
+b6
+  rotate: false
+  xy: 607, 95
+  size: 31, 36
+  orig: 31, 36
+  offset: 0, 0
+  index: -1
+b7
+  rotate: false
+  xy: 640, 99
+  size: 28, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 491, 51
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+f1
+  rotate: false
+  xy: 451, 133
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1
+f2
+  rotate: false
+  xy: 564, 133
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1
+f3
+  rotate: false
+  xy: 677, 133
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1
+f4
+  rotate: false
+  xy: 790, 133
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1
+f5
+  rotate: false
+  xy: 903, 133
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1
+f6
+  rotate: true
+  xy: 208, 5
+  size: 111, 113
+  orig: 111, 113
+  offset: 0, 0
+  index: -1

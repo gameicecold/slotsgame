@@ -1,0 +1,27 @@
+
+lbtb_zqsjb_shaozi.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a3
+  rotate: false
+  xy: 0, 102
+  size: 137, 135
+  orig: 137, 135
+  offset: 0, 0
+  index: -1
+a3b
+  rotate: false
+  xy: 0, 0
+  size: 125, 100
+  orig: 125, 100
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 139, 157
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

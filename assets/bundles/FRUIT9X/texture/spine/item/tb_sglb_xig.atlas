@@ -1,0 +1,27 @@
+
+tb_sglb_xig.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/GUANG
+  rotate: false
+  xy: 0, 87
+  size: 134, 114
+  orig: 134, 114
+  offset: 0, 0
+  index: -1
+images/qiekai
+  rotate: false
+  xy: 136, 141
+  size: 68, 60
+  orig: 68, 60
+  offset: 0, 0
+  index: -1
+images/xigua
+  rotate: false
+  xy: 0, 0
+  size: 92, 85
+  orig: 92, 85
+  offset: 0, 0
+  index: -1

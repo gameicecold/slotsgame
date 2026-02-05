@@ -1,0 +1,111 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "8696ea56-6890-4c07-bc82-9aaef165a4be",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "a5307": {
+      "importer": "sprite-frame",
+      "uuid": "8696ea56-6890-4c07-bc82-9aaef165a4be@a5307",
+      "displayName": "",
+      "id": "a5307",
+      "name": "s_03_blurred",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "8696ea56-6890-4c07-bc82-9aaef165a4be",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 17,
+        "offsetY": -5,
+        "trimX": 0,
+        "trimY": 2,
+        "width": 210,
+        "height": 311,
+        "rawWidth": 252,
+        "rawHeight": 320,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "1410b189-ba20-4fef-86be-52fd12752f86@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bcfc0": {
+      "importer": "sprite-frame",
+      "uuid": "8696ea56-6890-4c07-bc82-9aaef165a4be@bcfc0",
+      "displayName": "",
+      "id": "bcfc0",
+      "name": "s_03_normal",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "8696ea56-6890-4c07-bc82-9aaef165a4be",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 17,
+        "offsetY": -6,
+        "trimX": 212,
+        "trimY": 66,
+        "width": 210,
+        "height": 247,
+        "rawWidth": 252,
+        "rawHeight": 262,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "1410b189-ba20-4fef-86be-52fd12752f86@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "slot_07.png",
+    "format": 2,
+    "textureUuid": "1410b189-ba20-4fef-86be-52fd12752f86@6c48a",
+    "uuid": "8696ea56-6890-4c07-bc82-9aaef165a4be"
+  }
+}

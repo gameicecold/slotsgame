@@ -1,0 +1,174 @@
+
+za_sz_wansjlb.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0
+  rotate: false
+  xy: 0, 789
+  size: 193, 202
+  orig: 193, 202
+  offset: 0, 0
+  index: -1
+a0a
+  rotate: false
+  xy: 390, 673
+  size: 193, 114
+  orig: 193, 114
+  offset: 0, 0
+  index: -1
+a1
+  rotate: false
+  xy: 0, 585
+  size: 193, 202
+  orig: 193, 202
+  offset: 0, 0
+  index: -1
+a1a
+  rotate: false
+  xy: 585, 877
+  size: 193, 114
+  orig: 193, 114
+  offset: 0, 0
+  index: -1
+a1b
+  rotate: false
+  xy: 195, 69
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 195, 789
+  size: 193, 202
+  orig: 193, 202
+  offset: 0, 0
+  index: -1
+a2a
+  rotate: false
+  xy: 0, 61
+  size: 193, 114
+  orig: 193, 114
+  offset: 0, 0
+  index: -1
+a2b
+  rotate: false
+  xy: 585, 629
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+a3
+  rotate: false
+  xy: 0, 381
+  size: 193, 202
+  orig: 193, 202
+  offset: 0, 0
+  index: -1
+a3a
+  rotate: true
+  xy: 195, 201
+  size: 193, 114
+  orig: 193, 114
+  offset: 0, 0
+  index: -1
+a3b
+  rotate: false
+  xy: 717, 629
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+a4
+  rotate: false
+  xy: 195, 585
+  size: 193, 202
+  orig: 193, 202
+  offset: 0, 0
+  index: -1
+a4a
+  rotate: false
+  xy: 585, 761
+  size: 193, 114
+  orig: 193, 114
+  offset: 0, 0
+  index: -1
+a4b
+  rotate: false
+  xy: 849, 629
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+a5
+  rotate: false
+  xy: 390, 789
+  size: 193, 202
+  orig: 193, 202
+  offset: 0, 0
+  index: -1
+a5a
+  rotate: false
+  xy: 780, 877
+  size: 193, 114
+  orig: 193, 114
+  offset: 0, 0
+  index: -1
+a5b
+  rotate: false
+  xy: 311, 264
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+a6
+  rotate: false
+  xy: 0, 177
+  size: 193, 202
+  orig: 193, 202
+  offset: 0, 0
+  index: -1
+a6a
+  rotate: false
+  xy: 780, 761
+  size: 193, 114
+  orig: 193, 114
+  offset: 0, 0
+  index: -1
+a6b
+  rotate: false
+  xy: 327, 132
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 195, 396
+  size: 186, 187
+  orig: 186, 187
+  offset: 0, 0
+  index: -1
+c01
+  rotate: false
+  xy: 390, 595
+  size: 157, 76
+  orig: 157, 76
+  offset: 0, 0
+  index: -1
+c02
+  rotate: false
+  xy: 0, 0
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 327, 67
+  size: 64, 63
+  orig: 64, 63
+  offset: 0, 0
+  index: -1

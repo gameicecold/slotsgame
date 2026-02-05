@@ -1,0 +1,90 @@
+
+sq_jbyxlbmy.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b01
+  rotate: false
+  xy: 0, 261
+  size: 167, 161
+  orig: 167, 161
+  offset: 0, 0
+  index: -1
+b6
+  rotate: false
+  xy: 0, 130
+  size: 130, 129
+  orig: 130, 129
+  offset: 0, 0
+  index: -1
+d01
+  rotate: false
+  xy: 169, 294
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d02
+  rotate: false
+  xy: 0, 0
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d03
+  rotate: false
+  xy: 299, 294
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d04
+  rotate: false
+  xy: 429, 294
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d05
+  rotate: false
+  xy: 559, 294
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d06
+  rotate: false
+  xy: 689, 294
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d07
+  rotate: false
+  xy: 819, 294
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d08
+  rotate: false
+  xy: 132, 131
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d09
+  rotate: false
+  xy: 262, 164
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+d10
+  rotate: false
+  xy: 392, 164
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

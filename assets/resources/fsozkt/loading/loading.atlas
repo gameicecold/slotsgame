@@ -1,0 +1,76 @@
+
+loading.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gold_1
+  rotate: false
+  xy: 2, 2
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_2
+  rotate: false
+  xy: 134, 134
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_3
+  rotate: false
+  xy: 204, 134
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_4
+  rotate: false
+  xy: 274, 134
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_5
+  rotate: false
+  xy: 344, 134
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_6
+  rotate: false
+  xy: 414, 134
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_7
+  rotate: false
+  xy: 72, 2
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_8
+  rotate: false
+  xy: 142, 62
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+gold_9
+  rotate: false
+  xy: 212, 62
+  size: 68, 70
+  orig: 68, 70
+  offset: 0, 0
+  index: -1
+loaing01
+  rotate: false
+  xy: 2, 74
+  size: 130, 130
+  orig: 130, 130
+  offset: 0, 0
+  index: -1

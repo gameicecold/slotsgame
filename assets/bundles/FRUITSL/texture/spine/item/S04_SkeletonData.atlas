@@ -1,0 +1,208 @@
+S04_SkeletonData.png
+size: 2032,1345
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Lantern_rays
+  rotate: false
+  xy: 2,843
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+bar-1 copy
+  rotate: false
+  xy: 561,405
+  size: 416,458
+  orig: 416,458
+  offset: 0,0
+  index: -1
+bar-1_shadow
+  rotate: false
+  xy: 561,865
+  size: 435,478
+  orig: 435,478
+  offset: 0,0
+  index: -1
+bar-2
+  rotate: false
+  xy: 979,392
+  size: 391,280
+  orig: 391,280
+  offset: 0,0
+  index: -1
+bar-2 _shadow
+  rotate: false
+  xy: 998,674
+  size: 411,299
+  orig: 411,299
+  offset: 0,0
+  index: -1
+bar_3 copy
+  rotate: false
+  xy: 998,975
+  size: 401,368
+  orig: 401,368
+  offset: 0,0
+  index: -1
+bar_3_shadow
+  rotate: false
+  xy: 2,2
+  size: 421,337
+  orig: 421,337
+  offset: 0,0
+  index: -1
+bar_4 copy
+  rotate: false
+  xy: 1372,390
+  size: 341,282
+  orig: 341,282
+  offset: 0,0
+  index: -1
+bar_4_shadow
+  rotate: false
+  xy: 1411,674
+  size: 359,301
+  orig: 359,301
+  offset: 0,0
+  index: -1
+drum_particles
+  rotate: false
+  xy: 2,341
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+gold-sparkles
+  rotate: false
+  xy: 1401,977
+  size: 370,366
+  orig: 370,366
+  offset: 0,0
+  index: -1
+gold_bar_cc_00000
+  rotate: true
+  xy: 1773,1040
+  size: 303,257
+  orig: 303,257
+  offset: 0,0
+  index: -1
+gold_bar_cc_00001
+  rotate: false
+  xy: 1176,131
+  size: 303,257
+  orig: 303,257
+  offset: 0,0
+  index: -1
+gold_bar_cc_00002
+  rotate: false
+  xy: 1481,131
+  size: 303,257
+  orig: 303,257
+  offset: 0,0
+  index: -1
+gold_bar_cc_00003
+  rotate: true
+  xy: 1773,735
+  size: 303,257
+  orig: 303,257
+  offset: 0,0
+  index: -1
+gold_bar_cc_00004
+  rotate: true
+  xy: 1772,430
+  size: 303,257
+  orig: 303,257
+  offset: 0,0
+  index: -1
+gold_bar_strke_00000
+  rotate: false
+  xy: 1032,5
+  size: 96,87
+  orig: 96,87
+  offset: 0,0
+  index: -1
+gold_bar_strke_00001
+  rotate: false
+  xy: 1431,42
+  size: 96,87
+  orig: 96,87
+  offset: 0,0
+  index: -1
+gold_bar_strke_00002
+  rotate: false
+  xy: 1529,42
+  size: 96,87
+  orig: 96,87
+  offset: 0,0
+  index: -1
+gold_bar_strke_00003
+  rotate: false
+  xy: 1627,42
+  size: 96,87
+  orig: 96,87
+  offset: 0,0
+  index: -1
+gold_bar_strke_00004
+  rotate: true
+  xy: 1914,187
+  size: 96,87
+  orig: 96,87
+  offset: 0,0
+  index: -1
+light1
+  rotate: false
+  xy: 1304,4
+  size: 125,125
+  orig: 125,125
+  offset: 0,0
+  index: -1
+light2
+  rotate: false
+  xy: 1786,157
+  size: 126,126
+  orig: 126,126
+  offset: 0,0
+  index: -1
+lights
+  rotate: true
+  xy: 1176,4
+  size: 125,126
+  orig: 125,126
+  offset: 0,0
+  index: -1
+shadow1
+  rotate: true
+  xy: 908,15
+  size: 77,122
+  orig: 77,122
+  offset: 0,0
+  index: -1
+shadow_2
+  rotate: true
+  xy: 716,6
+  size: 397,190
+  orig: 397,190
+  offset: 0,0
+  index: -1
+shadow_3
+  rotate: false
+  xy: 908,94
+  size: 266,296
+  orig: 266,296
+  offset: 0,0
+  index: -1
+shadow_4
+  rotate: true
+  xy: 425,3
+  size: 336,289
+  orig: 336,289
+  offset: 0,0
+  index: -1
+star spark
+  rotate: false
+  xy: 1786,285
+  size: 180,143
+  orig: 180,143
+  offset: 0,0
+  index: -1

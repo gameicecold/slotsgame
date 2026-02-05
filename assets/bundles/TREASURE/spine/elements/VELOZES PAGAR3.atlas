@@ -1,0 +1,83 @@
+
+VELOZES PAGAR3.png
+size: 542,203
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+PAGAR
+  rotate: false
+  xy: 232, 0
+  size: 117, 35
+  orig: 119, 37
+  offset: 1, 1
+  index: -1
+aaaa
+  rotate: false
+  xy: 423, 37
+  size: 77, 71
+  orig: 91, 75
+  offset: 9, 1
+  index: -1
+g
+  rotate: true
+  xy: 423, 110
+  size: 93, 90
+  orig: 94, 92
+  offset: 1, 2
+  index: -1
+gg
+  rotate: false
+  xy: 0, 1
+  size: 230, 202
+  orig: 231, 204
+  offset: 0, 1
+  index: -1
+ggg
+  rotate: true
+  xy: 368, 54
+  size: 149, 53
+  orig: 150, 67
+  offset: 0, 0
+  index: -1
+hd
+  rotate: true
+  xy: 232, 37
+  size: 166, 134
+  orig: 172, 142
+  offset: 3, 3
+  index: -1
+hg
+  rotate: false
+  xy: 468, 5
+  size: 50, 30
+  orig: 52, 32
+  offset: 1, 1
+  index: -1
+veLOZES
+  rotate: false
+  xy: 351, 5
+  size: 115, 30
+  orig: 117, 32
+  offset: 1, 1
+  index: -1
+xx
+  rotate: false
+  xy: 502, 56
+  size: 22, 25
+  orig: 24, 27
+  offset: 1, 1
+  index: -1
+xx2
+  rotate: false
+  xy: 520, 29
+  size: 22, 25
+  orig: 24, 27
+  offset: 1, 1
+  index: -1
+xxxxx
+  rotate: true
+  xy: 502, 83
+  size: 25, 24
+  orig: 32, 30
+  offset: 3, 3
+  index: -1

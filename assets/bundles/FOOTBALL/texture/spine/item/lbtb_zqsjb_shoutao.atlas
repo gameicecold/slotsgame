@@ -1,0 +1,41 @@
+
+lbtb_zqsjb_shoutao.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a3
+  rotate: false
+  xy: 0, 0
+  size: 113, 123
+  orig: 113, 123
+  offset: 0, 0
+  index: -1
+a3b
+  rotate: false
+  xy: 115, 0
+  size: 113, 123
+  orig: 113, 123
+  offset: 0, 0
+  index: -1
+a4
+  rotate: false
+  xy: 230, 23
+  size: 101, 100
+  orig: 101, 100
+  offset: 0, 0
+  index: -1
+a4b
+  rotate: false
+  xy: 333, 23
+  size: 101, 100
+  orig: 101, 100
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 436, 43
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

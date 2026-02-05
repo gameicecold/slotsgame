@@ -1,0 +1,27 @@
+
+za_pmd_sglbjm.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 0, 67
+  size: 562, 127
+  orig: 562, 127
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 564, 67
+  size: 562, 127
+  orig: 562, 127
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 0, 0
+  size: 65, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,68 @@
+S09_SkeletonData.png
+size: 1808,657
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Lantern_rays1
+  rotate: true
+  xy: 804,98
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+Layer 11
+  rotate: true
+  xy: 804,6
+  size: 24,21
+  orig: 24,21
+  offset: 0,0
+  index: -1
+Layer 12
+  rotate: true
+  xy: 850,8
+  size: 22,16
+  orig: 22,16
+  offset: 0,0
+  index: -1
+Layer 13
+  rotate: false
+  xy: 827,8
+  size: 21,22
+  orig: 21,22
+  offset: 0,0
+  index: -1
+Layer 14
+  rotate: true
+  xy: 868,2
+  size: 38,63
+  orig: 38,63
+  offset: 0,0
+  index: -1
+Layer 15
+  rotate: true
+  xy: 804,32
+  size: 64,49
+  orig: 64,49
+  offset: 0,0
+  index: -1
+Layer 16
+  rotate: true
+  xy: 855,42
+  size: 54,47
+  orig: 54,47
+  offset: 0,0
+  index: -1
+drop_2
+  rotate: false
+  xy: 2,3
+  size: 800,652
+  orig: 800,652
+  offset: 0,0
+  index: -1
+drum_particles
+  rotate: true
+  xy: 1306,98
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1

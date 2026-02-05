@@ -1,0 +1,41 @@
+
+tb_lbwsj_dcr.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 835, 169
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+dcr
+  rotate: false
+  xy: 230, 25
+  size: 226, 203
+  orig: 226, 203
+  offset: 0, 0
+  index: -1
+em_bg
+  rotate: true
+  xy: 458, 23
+  size: 205, 217
+  orig: 205, 217
+  offset: 0, 0
+  index: -1
+em_bg2
+  rotate: false
+  xy: 677, 64
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+em_bg_guang
+  rotate: false
+  xy: 0, 0
+  size: 228, 228
+  orig: 228, 228
+  offset: 0, 0
+  index: -1

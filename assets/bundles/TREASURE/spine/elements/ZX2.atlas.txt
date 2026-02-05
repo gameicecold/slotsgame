@@ -1,0 +1,48 @@
+
+ZX2.png
+size: 247,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijingguang
+  rotate: false
+  xy: 0, 257
+  size: 247, 255
+  orig: 300, 289
+  offset: 22, 27
+  index: -1
+g
+  rotate: true
+  xy: 0, 124
+  size: 131, 128
+  orig: 143, 137
+  offset: 7, 8
+  index: -1
+zi
+  rotate: true
+  xy: 211, 119
+  size: 136, 36
+  orig: 138, 38
+  offset: 1, 1
+  index: -1
+zz1
+  rotate: true
+  xy: 130, 175
+  size: 80, 79
+  orig: 84, 84
+  offset: 1, 3
+  index: -1
+zz2
+  rotate: false
+  xy: 130, 94
+  size: 79, 79
+  orig: 84, 84
+  offset: 3, 3
+  index: -1
+zz3
+  rotate: false
+  xy: 0, 0
+  size: 128, 122
+  orig: 142, 136
+  offset: 7, 8
+  index: -1

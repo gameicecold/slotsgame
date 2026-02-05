@@ -1,0 +1,165 @@
+{
+  "ver": "1.0.6",
+  "importer": "bitmap-font",
+  "imported": true,
+  "uuid": "3fdd0271-818b-4783-af3a-8b7ae6359b6b",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "_fntConfig": {
+      "commonHeight": 89,
+      "fontSize": 36,
+      "atlasName": "sb_labajs_sz02.png",
+      "fontDefDictionary": {
+        "9": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 200
+        },
+        "32": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 25
+        },
+        "46": {
+          "rect": {
+            "x": 83,
+            "y": 132,
+            "width": 17,
+            "height": 17
+          },
+          "xOffset": 0,
+          "yOffset": 71,
+          "xAdvance": 17
+        },
+        "48": {
+          "rect": {
+            "x": 84,
+            "y": 66,
+            "width": 40,
+            "height": 65
+          },
+          "xOffset": 0,
+          "yOffset": 24,
+          "xAdvance": 40
+        },
+        "49": {
+          "rect": {
+            "x": 126,
+            "y": 0,
+            "width": 31,
+            "height": 63
+          },
+          "xOffset": 0,
+          "yOffset": 25,
+          "xAdvance": 31
+        },
+        "50": {
+          "rect": {
+            "x": 42,
+            "y": 130,
+            "width": 40,
+            "height": 64
+          },
+          "xOffset": 0,
+          "yOffset": 24,
+          "xAdvance": 40
+        },
+        "51": {
+          "rect": {
+            "x": 125,
+            "y": 66,
+            "width": 40,
+            "height": 65
+          },
+          "xOffset": 0,
+          "yOffset": 24,
+          "xAdvance": 40
+        },
+        "52": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 42,
+            "height": 63
+          },
+          "xOffset": 0,
+          "yOffset": 25,
+          "xAdvance": 42
+        },
+        "53": {
+          "rect": {
+            "x": 0,
+            "y": 130,
+            "width": 41,
+            "height": 64
+          },
+          "xOffset": 0,
+          "yOffset": 25,
+          "xAdvance": 41
+        },
+        "54": {
+          "rect": {
+            "x": 84,
+            "y": 0,
+            "width": 41,
+            "height": 65
+          },
+          "xOffset": 0,
+          "yOffset": 24,
+          "xAdvance": 41
+        },
+        "55": {
+          "rect": {
+            "x": 43,
+            "y": 0,
+            "width": 34,
+            "height": 63
+          },
+          "xOffset": 0,
+          "yOffset": 25,
+          "xAdvance": 34
+        },
+        "56": {
+          "rect": {
+            "x": 42,
+            "y": 64,
+            "width": 41,
+            "height": 65
+          },
+          "xOffset": 0,
+          "yOffset": 24,
+          "xAdvance": 41
+        },
+        "57": {
+          "rect": {
+            "x": 0,
+            "y": 64,
+            "width": 41,
+            "height": 65
+          },
+          "xOffset": 0,
+          "yOffset": 24,
+          "xAdvance": 41
+        }
+      },
+      "kerningDict": {}
+    },
+    "fontSize": 36,
+    "textureUuid": "7d33adf8-7c78-4a53-81b9-871e922cdb2b"
+  }
+}

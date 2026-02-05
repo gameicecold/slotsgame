@@ -1,0 +1,55 @@
+
+tb_lbwsj_nw.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 865, 188
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+em_bg
+  rotate: false
+  xy: 490, 29
+  size: 206, 218
+  orig: 206, 218
+  offset: 0, 0
+  index: -1
+em_bg2
+  rotate: false
+  xy: 698, 72
+  size: 165, 175
+  orig: 165, 175
+  offset: 0, 0
+  index: -1
+em_bg_guang
+  rotate: false
+  xy: 260, 19
+  size: 228, 228
+  orig: 228, 228
+  offset: 0, 0
+  index: -1
+nw
+  rotate: false
+  xy: 0, 0
+  size: 258, 247
+  orig: 258, 247
+  offset: 0, 0
+  index: -1
+xb1
+  rotate: false
+  xy: 950, 131
+  size: 49, 55
+  orig: 49, 55
+  offset: 0, 0
+  index: -1
+xb2
+  rotate: false
+  xy: 865, 84
+  size: 83, 102
+  orig: 83, 102
+  offset: 0, 0
+  index: -1

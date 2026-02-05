@@ -1,0 +1,230 @@
+
+tanmu.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bai_lizi
+  rotate: false
+  xy: 1252, 502
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+d0a82d39
+  rotate: false
+  xy: 1977, 2009
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+info_win
+  rotate: false
+  xy: 1018, 351
+  size: 157, 57
+  orig: 157, 57
+  offset: 0, 0
+  index: -1
+respin_utw
+  rotate: true
+  xy: 1877, 1518
+  size: 522, 98
+  orig: 522, 98
+  offset: 0, 0
+  index: -1
+respin_utw_en
+  rotate: false
+  xy: 1252, 530
+  size: 489, 82
+  orig: 489, 82
+  offset: 0, 0
+  index: -1
+wc_shine
+  rotate: false
+  xy: 627, 20
+  size: 389, 388
+  orig: 389, 388
+  offset: 0, 0
+  index: -1
+win_en
+  rotate: false
+  xy: 1877, 1463
+  size: 88, 53
+  orig: 88, 53
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_00
+  rotate: false
+  xy: 2, 1838
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_01
+  rotate: false
+  xy: 2, 1634
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_02
+  rotate: false
+  xy: 627, 1838
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_03
+  rotate: false
+  xy: 2, 1430
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_04
+  rotate: false
+  xy: 627, 1634
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_05
+  rotate: false
+  xy: 1252, 1838
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_06
+  rotate: false
+  xy: 2, 1226
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_07
+  rotate: false
+  xy: 627, 1430
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_08
+  rotate: false
+  xy: 1252, 1634
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_09
+  rotate: false
+  xy: 2, 1022
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_10
+  rotate: false
+  xy: 627, 1226
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_11
+  rotate: false
+  xy: 1252, 1430
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_12
+  rotate: false
+  xy: 2, 818
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_13
+  rotate: false
+  xy: 627, 1022
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_14
+  rotate: false
+  xy: 1252, 1226
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_15
+  rotate: false
+  xy: 2, 614
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_16
+  rotate: false
+  xy: 627, 818
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_17
+  rotate: false
+  xy: 1252, 1022
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_18
+  rotate: false
+  xy: 2, 410
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_19
+  rotate: false
+  xy: 627, 614
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_20
+  rotate: false
+  xy: 1252, 818
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_21
+  rotate: false
+  xy: 2, 206
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_22
+  rotate: false
+  xy: 627, 410
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_23
+  rotate: false
+  xy: 1252, 614
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1
+xulie/lizi_sankai_24
+  rotate: false
+  xy: 2, 2
+  size: 623, 202
+  orig: 623, 202
+  offset: 0, 0
+  index: -1

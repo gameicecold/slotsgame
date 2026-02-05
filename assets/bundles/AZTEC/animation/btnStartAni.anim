@@ -1,0 +1,278 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "btnStartAni",
+    "_objFlags": 0,
+    "_native": "",
+    "sample": 40,
+    "speed": 1,
+    "wrapMode": 0,
+    "_duration": 1.1,
+    "_hash": 0,
+    "_tracks": [
+      {
+        "__id__": 1
+      }
+    ],
+    "_events": [],
+    "_exoticAnimation": null
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 2
+      }
+    },
+    "_channel": {
+      "__id__": 4
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 3
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0,
+      0.025,
+      0.05,
+      0.075,
+      0.1,
+      0.125,
+      0.15,
+      0.175,
+      0.2,
+      0.225,
+      0.25,
+      0.275,
+      0.3,
+      0.325,
+      0.35,
+      0.375,
+      0.4,
+      0.425,
+      0.45,
+      0.475,
+      0.5,
+      0.525,
+      0.55,
+      0.575,
+      0.6,
+      0.625,
+      0.65,
+      0.675,
+      0.7,
+      0.725,
+      0.75,
+      0.775,
+      0.8,
+      0.825,
+      0.85,
+      0.875,
+      0.9,
+      0.925,
+      0.95,
+      0.975,
+      1,
+      1.025,
+      1.05,
+      1.075
+    ],
+    "_values": [
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@66881",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@fbb80",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@6da38",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@9cfbc",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@396a5",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@0ccae",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@37085",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@c2dab",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@1faf2",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@0dbbd",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@ebdb0",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@4ce66",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@69040",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@9705b",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@92ef7",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@2ec55",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@39593",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@24a5d",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@6033d",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@a9cbf",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@2d974",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@86554",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@5fc27",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@bac1f",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@7ddf7",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@e13b8",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@0cae1",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@9cc80",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@a1831",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@a6284",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@b927e",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@8dee2",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@80b00",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@678fb",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@46a62",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@1080b",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@47f88",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@74fc2",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@83c2b",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@2ff76",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@f2ad0",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@6d226",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@cbbef",
+        "__expectedType__": "cc.Asset"
+      },
+      {
+        "__uuid__": "850505c4-33f6-4c76-8500-2d23205439d3@cde8f",
+        "__expectedType__": "cc.Asset"
+      }
+    ]
+  }
+]

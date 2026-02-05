@@ -1,0 +1,578 @@
+
+dajiang.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_bg
+  rotate: false
+  xy: 760, 943
+  size: 756, 1103
+  orig: 756, 1103
+  offset: 0, 0
+  index: -1
+mw
+  rotate: false
+  xy: 1142, 700
+  size: 354, 241
+  orig: 354, 241
+  offset: 0, 0
+  index: -1
+mw_bg
+  rotate: true
+  xy: 2, 62
+  size: 756, 1138
+  orig: 756, 1138
+  offset: 0, 0
+  index: -1
+smw
+  rotate: false
+  xy: 1396, 321
+  size: 622, 237
+  orig: 622, 237
+  offset: 0, 0
+  index: -1
+smw_bg
+  rotate: false
+  xy: 2, 820
+  size: 756, 1226
+  orig: 756, 1226
+  offset: 0, 0
+  index: -1
+smw_en
+  rotate: true
+  xy: 1142, 20
+  size: 538, 252
+  orig: 538, 252
+  offset: 0, 0
+  index: -1
+ui_particle
+  rotate: true
+  xy: 2, 2
+  size: 58, 59
+  orig: 58, 59
+  offset: 0, 0
+  index: -1
+xulie/bw_coin_00
+  rotate: false
+  xy: 760, 881
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+xulie/bw_coin_01
+  rotate: false
+  xy: 822, 881
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+xulie/bw_coin_02
+  rotate: false
+  xy: 884, 881
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+xulie/bw_coin_03
+  rotate: false
+  xy: 946, 881
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+xulie/bw_coin_04
+  rotate: false
+  xy: 1008, 881
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+xulie/bw_coin_05
+  rotate: false
+  xy: 1070, 881
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+xulie/caidai_00
+  rotate: true
+  xy: 1518, 1552
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_01
+  rotate: true
+  xy: 1518, 1056
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_02
+  rotate: true
+  xy: 1518, 560
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_00
+  rotate: false
+  xy: 63, 57
+  size: 3, 3
+  orig: 3, 3
+  offset: 0, 0
+  index: -1
+xulie2/spark_00
+  rotate: false
+  xy: 1396, 5
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_01
+  rotate: false
+  xy: 1655, 5
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+
+dajiang2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw
+  rotate: false
+  xy: 1149, 1307
+  size: 403, 228
+  orig: 403, 228
+  offset: 0, 0
+  index: -1
+bw_en
+  rotate: false
+  xy: 1554, 1395
+  size: 452, 140
+  orig: 452, 140
+  offset: 0, 0
+  index: -1
+bw_glow
+  rotate: true
+  xy: 662, 1293
+  size: 242, 243
+  orig: 242, 243
+  offset: 0, 0
+  index: -1
+fashe
+  rotate: false
+  xy: 2, 1287
+  size: 658, 744
+  orig: 658, 744
+  offset: 0, 0
+  index: -1
+xulie/caidai_03
+  rotate: true
+  xy: 2, 791
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_04
+  rotate: true
+  xy: 525, 791
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_05
+  rotate: true
+  xy: 662, 1537
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_06
+  rotate: false
+  xy: 1048, 782
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_07
+  rotate: true
+  xy: 1185, 1537
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_08
+  rotate: true
+  xy: 2, 295
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_09
+  rotate: false
+  xy: 525, 268
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_10
+  rotate: true
+  xy: 1021, 286
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_11
+  rotate: false
+  xy: 1544, 784
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_12
+  rotate: false
+  xy: 1544, 261
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_01
+  rotate: true
+  xy: 907, 1305
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/spark_02
+  rotate: true
+  xy: 2, 36
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_03
+  rotate: false
+  xy: 1708, 1717
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_04
+  rotate: true
+  xy: 1021, 27
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_05
+  rotate: true
+  xy: 318, 9
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_06
+  rotate: true
+  xy: 634, 9
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_07
+  rotate: true
+  xy: 1337, 2
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_08
+  rotate: true
+  xy: 1653, 2
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+
+dajiang3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mw_en
+  rotate: false
+  xy: 994, 1743
+  size: 559, 142
+  orig: 559, 142
+  offset: 0, 0
+  index: -1
+xulie/caidai_13
+  rotate: false
+  xy: 2, 1364
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_14
+  rotate: false
+  xy: 2, 841
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_15
+  rotate: false
+  xy: 498, 1364
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_16
+  rotate: false
+  xy: 2, 318
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie/caidai_17
+  rotate: false
+  xy: 498, 841
+  size: 494, 521
+  orig: 494, 521
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_02
+  rotate: false
+  xy: 1016, 610
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_03
+  rotate: false
+  xy: 1310, 869
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_04
+  rotate: true
+  xy: 1555, 1655
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_05
+  rotate: true
+  xy: 1797, 1655
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_06
+  rotate: false
+  xy: 1512, 1413
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_07
+  rotate: false
+  xy: 1512, 1171
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_08
+  rotate: false
+  xy: 1744, 1413
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_09
+  rotate: false
+  xy: 1744, 1171
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_10
+  rotate: false
+  xy: 1542, 929
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_11
+  rotate: false
+  xy: 1774, 929
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_12
+  rotate: false
+  xy: 1016, 368
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_13
+  rotate: false
+  xy: 1248, 610
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_14
+  rotate: false
+  xy: 1248, 368
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_15
+  rotate: true
+  xy: 1542, 697
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_16
+  rotate: false
+  xy: 1784, 687
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_17
+  rotate: false
+  xy: 1480, 455
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_18
+  rotate: true
+  xy: 1712, 455
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_19
+  rotate: true
+  xy: 1480, 223
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_20
+  rotate: false
+  xy: 1722, 213
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_21
+  rotate: false
+  xy: 520, 283
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_22
+  rotate: false
+  xy: 752, 283
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_23
+  rotate: false
+  xy: 520, 41
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_24
+  rotate: false
+  xy: 752, 41
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/bw_firework_25
+  rotate: false
+  xy: 984, 126
+  size: 230, 240
+  orig: 230, 240
+  offset: 0, 0
+  index: -1
+xulie2/spark_09
+  rotate: false
+  xy: 2, 2
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_10
+  rotate: false
+  xy: 498, 525
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_11
+  rotate: false
+  xy: 994, 1427
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_12
+  rotate: false
+  xy: 994, 1111
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_13
+  rotate: false
+  xy: 1253, 1427
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_14
+  rotate: false
+  xy: 1253, 1111
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_15
+  rotate: true
+  xy: 994, 852
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_16
+  rotate: false
+  xy: 261, 2
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1
+xulie2/spark_17
+  rotate: false
+  xy: 757, 525
+  size: 257, 314
+  orig: 257, 314
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,167 @@
+
+tb_lbwsj_mfs.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 470, 105
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+bt
+  rotate: false
+  xy: 470, 166
+  size: 192, 62
+  orig: 192, 62
+  offset: 0, 0
+  index: -1
+jn
+  rotate: false
+  xy: 318, 78
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+magic_1
+  rotate: false
+  xy: 664, 191
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_10
+  rotate: true
+  xy: 601, 58
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_11
+  rotate: false
+  xy: 640, 113
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_12
+  rotate: false
+  xy: 640, 74
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_13
+  rotate: false
+  xy: 748, 113
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_14
+  rotate: false
+  xy: 748, 74
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_15
+  rotate: false
+  xy: 856, 113
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_16
+  rotate: false
+  xy: 856, 74
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_17
+  rotate: false
+  xy: 640, 35
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_2
+  rotate: false
+  xy: 772, 191
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_3
+  rotate: false
+  xy: 880, 191
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_4
+  rotate: false
+  xy: 318, 39
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_5
+  rotate: false
+  xy: 470, 66
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_6
+  rotate: false
+  xy: 664, 152
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_7
+  rotate: false
+  xy: 772, 152
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_8
+  rotate: false
+  xy: 880, 152
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+magic_9
+  rotate: false
+  xy: 300, 0
+  size: 106, 37
+  orig: 106, 37
+  offset: 0, 0
+  index: -1
+mfs
+  rotate: false
+  xy: 0, 9
+  size: 182, 219
+  orig: 182, 219
+  offset: 0, 0
+  index: -1
+mfs2
+  rotate: false
+  xy: 184, 46
+  size: 132, 182
+  orig: 132, 182
+  offset: 0, 0
+  index: -1
+yz
+  rotate: false
+  xy: 184, 9
+  size: 114, 35
+  orig: 114, 35
+  offset: 0, 0
+  index: -1

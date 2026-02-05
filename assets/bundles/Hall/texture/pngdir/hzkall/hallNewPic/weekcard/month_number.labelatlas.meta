@@ -1,0 +1,157 @@
+{
+  "ver": "1.0.1",
+  "importer": "label-atlas",
+  "imported": true,
+  "uuid": "26ca4e24-ec6d-42d8-ba2a-28434e79dcd5",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "itemWidth": 17,
+    "itemHeight": 37,
+    "startChar": ".",
+    "spriteFrameUuid": "6dcda693-2c6f-433e-b106-3ded9702a0e0@f9941",
+    "fontSize": 32.56,
+    "_fntConfig": {
+      "commonHeight": 37,
+      "fontSize": 32,
+      "atlasName": "month_number",
+      "fontDefDictionary": {
+        "46": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "47": {
+          "rect": {
+            "x": 17,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "48": {
+          "rect": {
+            "x": 34,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "49": {
+          "rect": {
+            "x": 51,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "50": {
+          "rect": {
+            "x": 68,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "51": {
+          "rect": {
+            "x": 85,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "52": {
+          "rect": {
+            "x": 102,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "53": {
+          "rect": {
+            "x": 119,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "54": {
+          "rect": {
+            "x": 136,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "55": {
+          "rect": {
+            "x": 153,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "56": {
+          "rect": {
+            "x": 170,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        },
+        "57": {
+          "rect": {
+            "x": 187,
+            "y": 0,
+            "width": 17,
+            "height": 37
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 17
+        }
+      },
+      "kerningDict": {}
+    }
+  }
+}

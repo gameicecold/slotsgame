@@ -1,0 +1,334 @@
+joker_SkeletonData.png
+size: 2001,1716
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 1743,565
+  size: 247,134
+  orig: 247,134
+  offset: 0,0
+  index: -1
+02
+  rotate: false
+  xy: 1743,429
+  size: 247,134
+  orig: 247,134
+  offset: 0,0
+  index: -1
+03
+  rotate: false
+  xy: 1743,293
+  size: 247,134
+  orig: 247,134
+  offset: 0,0
+  index: -1
+04
+  rotate: false
+  xy: 1743,157
+  size: 247,134
+  orig: 247,134
+  offset: 0,0
+  index: -1
+05
+  rotate: true
+  xy: 797,429
+  size: 247,134
+  orig: 247,134
+  offset: 0,0
+  index: -1
+06
+  rotate: true
+  xy: 933,429
+  size: 247,134
+  orig: 247,134
+  offset: 0,0
+  index: -1
+07
+  rotate: true
+  xy: 1069,429
+  size: 247,134
+  orig: 247,134
+  offset: 0,0
+  index: -1
+Eye_ball_L
+  rotate: true
+  xy: 1887,1496
+  size: 30,31
+  orig: 30,31
+  offset: 0,0
+  index: -1
+Layer 357
+  rotate: false
+  xy: 2,420
+  size: 793,1294
+  orig: 793,1294
+  offset: 0,0
+  index: -1
+Layer 67530
+  rotate: true
+  xy: 1392,1528
+  size: 186,531
+  orig: 186,531
+  offset: 0,0
+  index: -1
+N
+  rotate: true
+  xy: 1392,3
+  size: 697,349
+  orig: 697,349
+  offset: 0,0
+  index: -1
+NECK
+  rotate: true
+  xy: 1168,1373
+  size: 236,212
+  orig: 236,212
+  offset: 0,0
+  index: -1
+N_L
+  rotate: false
+  xy: 1887,1026
+  size: 104,97
+  orig: 104,97
+  offset: 0,0
+  index: -1
+N_R
+  rotate: false
+  xy: 1157,690
+  size: 94,94
+  orig: 94,94
+  offset: 0,0
+  index: -1
+eye_ball_R
+  rotate: false
+  xy: 1903,9
+  size: 29,29
+  orig: 29,29
+  offset: 0,0
+  index: -1
+eye_blink1
+  rotate: false
+  xy: 1168,1611
+  size: 216,53
+  orig: 216,53
+  offset: 0,0
+  index: -1
+eye_blink2
+  rotate: false
+  xy: 1168,1666
+  size: 217,48
+  orig: 217,48
+  offset: 0,0
+  index: -1
+eyeball
+  rotate: false
+  xy: 1163,1318
+  size: 196,53
+  orig: 196,53
+  offset: 0,0
+  index: -1
+face
+  rotate: true
+  xy: 1392,702
+  size: 328,431
+  orig: 328,431
+  offset: 0,0
+  index: -1
+hat_L
+  rotate: true
+  xy: 797,1028
+  size: 343,364
+  orig: 343,364
+  offset: 0,0
+  index: -1
+hat_R
+  rotate: true
+  xy: 797,678
+  size: 348,358
+  orig: 348,358
+  offset: 0,0
+  index: -1
+left_arm copy
+  rotate: false
+  xy: 797,1373
+  size: 369,341
+  orig: 369,341
+  offset: 0,0
+  index: -1
+left_arm f_01
+  rotate: true
+  xy: 1887,1171
+  size: 160,109
+  orig: 160,109
+  offset: 0,0
+  index: -1
+left_arm f_02
+  rotate: true
+  xy: 1253,728
+  size: 128,134
+  orig: 128,134
+  offset: 0,0
+  index: -1
+left_arm f_03
+  rotate: true
+  xy: 1925,1467
+  size: 112,74
+  orig: 112,74
+  offset: 0,0
+  index: -1
+left_arm f_04
+  rotate: true
+  xy: 1317,1033
+  size: 118,57
+  orig: 118,57
+  offset: 0,0
+  index: -1
+left_arm f_05
+  rotate: true
+  xy: 1157,881
+  size: 101,41
+  orig: 101,41
+  offset: 0,0
+  index: -1
+left_arm f_06
+  rotate: false
+  xy: 1322,1276
+  size: 68,40
+  orig: 68,40
+  offset: 0,0
+  index: -1
+left_arm f_07
+  rotate: false
+  xy: 1887,1333
+  size: 111,132
+  orig: 111,132
+  offset: 0,0
+  index: -1
+n_shadow
+  rotate: false
+  xy: 1392,1280
+  size: 493,246
+  orig: 493,246
+  offset: 0,0
+  index: -1
+nack_01
+  rotate: false
+  xy: 1392,1032
+  size: 493,246
+  orig: 493,246
+  offset: 0,0
+  index: -1
+right-arm
+  rotate: true
+  xy: 2,5
+  size: 413,693
+  orig: 413,693
+  offset: 0,0
+  index: -1
+right-arm_1
+  rotate: true
+  xy: 697,5
+  size: 413,693
+  orig: 413,693
+  offset: 0,0
+  index: -1
+right-arm_f_01
+  rotate: true
+  xy: 1305,937
+  size: 94,84
+  orig: 94,84
+  offset: 0,0
+  index: -1
+right-arm_f_010
+  rotate: false
+  xy: 1903,40
+  size: 96,115
+  orig: 96,115
+  offset: 0,0
+  index: -1
+right-arm_f_011
+  rotate: true
+  xy: 1925,1581
+  size: 133,74
+  orig: 133,74
+  offset: 0,0
+  index: -1
+right-arm_f_012
+  rotate: false
+  xy: 1887,1125
+  size: 109,44
+  orig: 109,44
+  offset: 0,0
+  index: -1
+right-arm_f_013
+  rotate: true
+  xy: 1157,786
+  size: 93,39
+  orig: 93,39
+  offset: 0,0
+  index: -1
+right-arm_f_02
+  rotate: true
+  xy: 1205,858
+  size: 124,97
+  orig: 124,97
+  offset: 0,0
+  index: -1
+right-arm_f_03
+  rotate: false
+  xy: 1163,1255
+  size: 157,61
+  orig: 157,61
+  offset: 0,0
+  index: -1
+right-arm_f_04
+  rotate: true
+  xy: 1322,1153
+  size: 121,60
+  orig: 121,60
+  offset: 0,0
+  index: -1
+right-arm_f_05
+  rotate: false
+  xy: 1163,1120
+  size: 152,133
+  orig: 152,133
+  offset: 0,0
+  index: -1
+right-arm_f_06
+  rotate: false
+  xy: 1743,2
+  size: 158,153
+  orig: 158,153
+  offset: 0,0
+  index: -1
+right-arm_f_07
+  rotate: false
+  xy: 1253,610
+  size: 118,116
+  orig: 118,116
+  offset: 0,0
+  index: -1
+right-arm_f_08
+  rotate: true
+  xy: 1825,701
+  size: 119,169
+  orig: 119,169
+  offset: 0,0
+  index: -1
+right-arm_f_09
+  rotate: false
+  xy: 1163,984
+  size: 140,134
+  orig: 140,134
+  offset: 0,0
+  index: -1
+right_hand_shadow
+  rotate: true
+  xy: 1825,822
+  size: 202,174
+  orig: 202,174
+  offset: 0,0
+  index: -1

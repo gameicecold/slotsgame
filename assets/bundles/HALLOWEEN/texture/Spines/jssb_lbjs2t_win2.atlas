@@ -1,0 +1,41 @@
+
+jssb_lbjs2t_win2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 0, 96
+  size: 2, 1
+  orig: 2, 1
+  offset: 0, 0
+  index: -1
+b01
+  rotate: false
+  xy: 149, 102
+  size: 123, 152
+  orig: 123, 152
+  offset: 0, 0
+  index: -1
+b02
+  rotate: false
+  xy: 0, 99
+  size: 147, 155
+  orig: 147, 155
+  offset: 0, 0
+  index: -1
+e1
+  rotate: false
+  xy: 149, 0
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+e7
+  rotate: false
+  xy: 274, 191
+  size: 64, 63
+  orig: 64, 63
+  offset: 0, 0
+  index: -1

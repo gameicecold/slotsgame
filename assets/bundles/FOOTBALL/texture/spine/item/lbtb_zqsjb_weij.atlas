@@ -1,0 +1,27 @@
+
+lbtb_zqsjb_weij.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a3
+  rotate: false
+  xy: 0, 0
+  size: 159, 106
+  orig: 159, 106
+  offset: 0, 0
+  index: -1
+a3b
+  rotate: false
+  xy: 161, 0
+  size: 159, 106
+  orig: 159, 106
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 322, 26
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1

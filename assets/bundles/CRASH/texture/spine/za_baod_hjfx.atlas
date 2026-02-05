@@ -1,0 +1,146 @@
+
+za_baod_hjfx.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b5
+  rotate: false
+  xy: 486, 142
+  size: 38, 50
+  orig: 38, 50
+  offset: 0, 0
+  index: -1
+c00
+  rotate: false
+  xy: 543, 249
+  size: 54, 28
+  orig: 54, 28
+  offset: 0, 0
+  index: -1
+c01
+  rotate: false
+  xy: 486, 279
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+c02
+  rotate: false
+  xy: 651, 425
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+c03
+  rotate: false
+  xy: 0, 0
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+c04
+  rotate: false
+  xy: 486, 194
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+c05
+  rotate: false
+  xy: 543, 279
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+c06
+  rotate: false
+  xy: 708, 425
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+c07
+  rotate: true
+  xy: 651, 368
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+c08
+  rotate: false
+  xy: 57, 0
+  size: 55, 83
+  orig: 55, 83
+  offset: 0, 0
+  index: -1
+d01
+  rotate: false
+  xy: 486, 364
+  size: 163, 144
+  orig: 163, 144
+  offset: 0, 0
+  index: -1
+d02
+  rotate: false
+  xy: 0, 85
+  size: 162, 19
+  orig: 162, 19
+  offset: 0, 0
+  index: -1
+d03
+  rotate: false
+  xy: 164, 96
+  size: 122, 8
+  orig: 122, 8
+  offset: 0, 0
+  index: -1
+e8
+  rotate: false
+  xy: 600, 332
+  size: 26, 30
+  orig: 26, 30
+  offset: 0, 0
+  index: -1
+img_bd_hj01
+  rotate: false
+  xy: 0, 308
+  size: 160, 200
+  orig: 160, 200
+  offset: 0, 0
+  index: -1
+img_bd_hj02
+  rotate: false
+  xy: 0, 106
+  size: 160, 200
+  orig: 160, 200
+  offset: 0, 0
+  index: -1
+img_bd_hj03
+  rotate: false
+  xy: 162, 308
+  size: 160, 200
+  orig: 160, 200
+  offset: 0, 0
+  index: -1
+img_bd_hj04
+  rotate: false
+  xy: 162, 106
+  size: 160, 200
+  orig: 160, 200
+  offset: 0, 0
+  index: -1
+img_bd_hj05
+  rotate: false
+  xy: 324, 308
+  size: 160, 200
+  orig: 160, 200
+  offset: 0, 0
+  index: -1
+img_bd_hj06
+  rotate: false
+  xy: 324, 106
+  size: 160, 200
+  orig: 160, 200
+  offset: 0, 0
+  index: -1

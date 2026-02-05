@@ -1,0 +1,20 @@
+
+tb_sglb_pingg.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+faguang
+  rotate: true
+  xy: 145, 9
+  size: 127, 140
+  orig: 127, 140
+  offset: 0, 0
+  index: -1
+gui-tiger-icon-17
+  rotate: false
+  xy: 0, 0
+  size: 143, 136
+  orig: 143, 136
+  offset: 0, 0
+  index: -1

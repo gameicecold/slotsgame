@@ -1,0 +1,208 @@
+big_win_SkeletonData.png
+size: 2018,1307
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Big_Win_rays
+  rotate: false
+  xy: 2,576
+  size: 889,500
+  orig: 889,500
+  offset: 0,0
+  index: -1
+Big_Win_sensational_cc_00000
+  rotate: true
+  xy: 1805,376
+  size: 343,62
+  orig: 343,62
+  offset: 0,0
+  index: -1
+Big_Win_sensational_cc_00001
+  rotate: true
+  xy: 1706,45
+  size: 343,62
+  orig: 343,62
+  offset: 0,0
+  index: -1
+Big_Win_sensational_cc_00002
+  rotate: true
+  xy: 1842,31
+  size: 343,62
+  orig: 343,62
+  offset: 0,0
+  index: -1
+Big_Win_sensational_cc_00003
+  rotate: true
+  xy: 1948,577
+  size: 343,62
+  orig: 343,62
+  offset: 0,0
+  index: -1
+Big_Win_stars
+  rotate: false
+  xy: 2,74
+  size: 889,500
+  orig: 889,500
+  offset: 0,0
+  index: -1
+back_particles
+  rotate: false
+  xy: 1250,908
+  size: 642,206
+  orig: 642,206
+  offset: 0,0
+  index: -1
+frame
+  rotate: false
+  xy: 2,33
+  size: 879,39
+  orig: 879,39
+  offset: 0,0
+  index: -1
+mega_m
+  rotate: false
+  xy: 1241,721
+  size: 582,185
+  orig: 582,185
+  offset: 0,0
+  index: -1
+mega_shdw_m
+  rotate: false
+  xy: 1078,15
+  size: 158,59
+  orig: 158,59
+  offset: 0,0
+  index: -1
+meter
+  rotate: true
+  xy: 893,38
+  size: 1038,183
+  orig: 1038,183
+  offset: 0,0
+  index: -1
+nice_N
+  rotate: true
+  xy: 1395,167
+  size: 552,188
+  orig: 552,188
+  offset: 0,0
+  index: -1
+nice_shdw_n
+  rotate: true
+  xy: 1956,963
+  size: 151,60
+  orig: 151,60
+  offset: 0,0
+  index: -1
+sensational_s
+  rotate: false
+  xy: 2,1078
+  size: 1246,227
+  orig: 1246,227
+  offset: 0,0
+  index: -1
+sensational_shdw_s
+  rotate: true
+  xy: 1770,50
+  size: 324,70
+  orig: 324,70
+  offset: 0,0
+  index: -1
+shdw
+  rotate: true
+  xy: 1241,118
+  size: 601,152
+  orig: 601,152
+  offset: 0,0
+  index: -1
+small_particles
+  rotate: true
+  xy: 1869,456
+  size: 450,37
+  orig: 450,37
+  offset: 0,0
+  index: -1
+sparks11
+  rotate: false
+  xy: 1395,12
+  size: 170,153
+  orig: 170,153
+  offset: 0,0
+  index: -1
+sparks6
+  rotate: false
+  xy: 1906,2
+  size: 70,70
+  orig: 70,70
+  offset: 0,0
+  index: -1
+sparks7
+  rotate: false
+  xy: 1241,46
+  size: 70,70
+  orig: 70,70
+  offset: 0,0
+  index: -1
+sparks8
+  rotate: false
+  xy: 1241,46
+  size: 70,70
+  orig: 70,70
+  offset: 0,0
+  index: -1
+sparks9
+  rotate: false
+  xy: 1906,2
+  size: 70,70
+  orig: 70,70
+  offset: 0,0
+  index: -1
+stick
+  rotate: true
+  xy: 1078,76
+  size: 1000,161
+  orig: 1000,161
+  offset: 0,0
+  index: -1
+streak1
+  rotate: true
+  xy: 1585,11
+  size: 377,119
+  orig: 377,119
+  offset: 0,0
+  index: -1
+streak2
+  rotate: true
+  xy: 1908,562
+  size: 358,38
+  orig: 358,38
+  offset: 0,0
+  index: -1
+streak3
+  rotate: true
+  xy: 1906,74
+  size: 380,105
+  orig: 380,105
+  offset: 0,0
+  index: -1
+streak5
+  rotate: true
+  xy: 1585,390
+  size: 329,218
+  orig: 329,218
+  offset: 0,0
+  index: -1
+super_U
+  rotate: false
+  xy: 1250,1116
+  size: 716,189
+  orig: 716,189
+  offset: 0,0
+  index: -1
+super_shdw_U copy
+  rotate: true
+  xy: 1894,922
+  size: 192,60
+  orig: 192,60
+  offset: 0,0
+  index: -1

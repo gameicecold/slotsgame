@@ -1,0 +1,642 @@
+
+CashArrived.png
+size: 2046, 1958
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+02d_0017_图层-33
+  rotate: true
+  xy: 1623, 1639
+  size: 170, 178
+  orig: 240, 267
+  offset: 37, 45
+  index: -1
+02d_0018_图层-32
+  rotate: true
+  xy: 1803, 1639
+  size: 170, 177
+  orig: 240, 267
+  offset: 37, 46
+  index: -1
+02d_0019_图层-31
+  rotate: true
+  xy: 178, 1574
+  size: 171, 180
+  orig: 240, 267
+  offset: 37, 45
+  index: -1
+02d_0020_图层-30
+  rotate: true
+  xy: 1275, 1493
+  size: 173, 179
+  orig: 240, 267
+  offset: 37, 46
+  index: -1
+02d_0021_图层-29
+  rotate: true
+  xy: 1456, 1464
+  size: 173, 181
+  orig: 240, 267
+  offset: 37, 45
+  index: -1
+02d_0022_图层-28
+  rotate: true
+  xy: 1639, 1464
+  size: 173, 181
+  orig: 240, 267
+  offset: 38, 45
+  index: -1
+02d_0023_图层-27
+  rotate: true
+  xy: 2, 1398
+  size: 174, 182
+  orig: 240, 267
+  offset: 38, 45
+  index: -1
+02d_0024_图层-26
+  rotate: true
+  xy: 186, 1368
+  size: 174, 181
+  orig: 240, 267
+  offset: 38, 46
+  index: -1
+02d_0025_图层-25
+  rotate: true
+  xy: 917, 1330
+  size: 176, 183
+  orig: 240, 267
+  offset: 38, 46
+  index: -1
+02d_0026_图层-24
+  rotate: true
+  xy: 369, 1368
+  size: 174, 183
+  orig: 240, 267
+  offset: 40, 46
+  index: -1
+02d_0027_图层-23
+  rotate: true
+  xy: 734, 1337
+  size: 175, 181
+  orig: 240, 267
+  offset: 40, 49
+  index: -1
+02d_0028_图层-22
+  rotate: true
+  xy: 554, 1351
+  size: 174, 178
+  orig: 240, 267
+  offset: 41, 53
+  index: -1
+02d_0029_图层-21
+  rotate: false
+  xy: 2, 1575
+  size: 174, 170
+  orig: 240, 267
+  offset: 41, 60
+  index: -1
+02d_0030_图层-20
+  rotate: false
+  xy: 1153, 1682
+  size: 173, 164
+  orig: 240, 267
+  offset: 41, 66
+  index: -1
+02d_0031_图层-19
+  rotate: false
+  xy: 978, 1688
+  size: 173, 158
+  orig: 240, 267
+  offset: 41, 72
+  index: -1
+02d_0032_图层-18
+  rotate: false
+  xy: 806, 1700
+  size: 170, 157
+  orig: 240, 267
+  offset: 42, 78
+  index: -1
+02d_0033_图层-17
+  rotate: true
+  xy: 897, 1514
+  size: 172, 186
+  orig: 240, 267
+  offset: 42, 53
+  index: -1
+02d_0034_图层-16
+  rotate: true
+  xy: 1085, 1508
+  size: 172, 188
+  orig: 240, 267
+  offset: 42, 53
+  index: -1
+02d_0035_图层-15
+  rotate: true
+  xy: 360, 1544
+  size: 171, 179
+  orig: 240, 267
+  offset: 44, 52
+  index: -1
+02d_0036_图层-14
+  rotate: true
+  xy: 541, 1544
+  size: 171, 177
+  orig: 240, 267
+  offset: 44, 50
+  index: -1
+02d_0037_图层-13
+  rotate: true
+  xy: 720, 1527
+  size: 171, 175
+  orig: 240, 267
+  offset: 44, 50
+  index: -1
+02d_0038_图层-12
+  rotate: true
+  xy: 1822, 1464
+  size: 173, 174
+  orig: 240, 267
+  offset: 42, 49
+  index: -1
+02d_0039_图层-11
+  rotate: false
+  xy: 2, 1184
+  size: 306, 182
+  orig: 308, 190
+  offset: 1, 0
+  index: -1
+_0000_图层-135
+  rotate: false
+  xy: 2, 1941
+  size: 17, 15
+  orig: 400, 400
+  offset: 71, 0
+  index: -1
+_0001_图层-134
+  rotate: true
+  xy: 91, 1923
+  size: 33, 36
+  orig: 400, 400
+  offset: 71, 3
+  index: -1
+_0002_图层-133
+  rotate: true
+  xy: 54, 1924
+  size: 32, 35
+  orig: 400, 400
+  offset: 73, 26
+  index: -1
+_0003_图层-132
+  rotate: false
+  xy: 566, 1871
+  size: 315, 85
+  orig: 400, 400
+  offset: 72, 0
+  index: -1
+_0004_图层-131
+  rotate: false
+  xy: 983, 1848
+  size: 385, 108
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0005_图层-130
+  rotate: false
+  xy: 2, 1747
+  size: 400, 131
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0006_图层-129
+  rotate: false
+  xy: 404, 1717
+  size: 400, 152
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0007_图层-128
+  rotate: false
+  xy: 1426, 1288
+  size: 400, 174
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0008_图层-127
+  rotate: false
+  xy: 310, 1152
+  size: 400, 197
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0009_图层-126
+  rotate: false
+  xy: 1298, 1070
+  size: 400, 216
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0010_图层-125
+  rotate: false
+  xy: 978, 829
+  size: 400, 239
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0011_图层-124
+  rotate: false
+  xy: 878, 40
+  size: 400, 260
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0030_图层-141
+  rotate: false
+  xy: 1280, 2
+  size: 400, 260
+  orig: 400, 400
+  offset: 0, 140
+  index: -1
+_0031_图层-140
+  rotate: false
+  xy: 294, 914
+  size: 390, 236
+  orig: 400, 400
+  offset: 0, 156
+  index: -1
+_0032_图层-139
+  rotate: false
+  xy: 712, 1121
+  size: 351, 207
+  orig: 400, 400
+  offset: 16, 172
+  index: -1
+_0033_图层-138
+  rotate: false
+  xy: 1102, 1310
+  size: 322, 181
+  orig: 400, 400
+  offset: 23, 181
+  index: -1
+_0034_图层-137
+  rotate: false
+  xy: 1328, 1668
+  size: 293, 161
+  orig: 400, 400
+  offset: 48, 184
+  index: -1
+_0035_图层-136
+  rotate: false
+  xy: 1718, 1811
+  size: 247, 145
+  orig: 400, 400
+  offset: 72, 181
+  index: -1
+a (1)
+  rotate: false
+  xy: 411, 1876
+  size: 153, 80
+  orig: 166, 86
+  offset: 1, 6
+  index: -1
+a (2)
+  rotate: true
+  xy: 311, 1880
+  size: 76, 98
+  orig: 76, 107
+  offset: 0, 0
+  index: -1
+a (3)
+  rotate: false
+  xy: 1560, 1831
+  size: 156, 125
+  orig: 157, 127
+  offset: 0, 0
+  index: -1
+a (4)
+  rotate: false
+  xy: 1370, 1839
+  size: 188, 117
+  orig: 189, 128
+  offset: 1, 11
+  index: -1
+a (5)
+  rotate: false
+  xy: 129, 1890
+  size: 77, 66
+  orig: 102, 70
+  offset: 24, 4
+  index: -1
+a (6)
+  rotate: false
+  xy: 208, 1883
+  size: 101, 73
+  orig: 105, 75
+  offset: 4, 0
+  index: -1
+a (7)
+  rotate: true
+  xy: 883, 1859
+  size: 97, 98
+  orig: 97, 99
+  offset: 0, 1
+  index: -1
+a (8)
+  rotate: false
+  xy: 21, 1928
+  size: 31, 28
+  orig: 31, 28
+  offset: 0, 0
+  index: -1
+guangquan
+  rotate: true
+  xy: 1065, 1078
+  size: 230, 231
+  orig: 254, 252
+  offset: 11, 7
+  index: -1
+li_0000_图层-23
+  rotate: false
+  xy: 1700, 1032
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0001_图层-22
+  rotate: false
+  xy: 2, 928
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0002_图层-21
+  rotate: false
+  xy: 686, 865
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0003_图层-20
+  rotate: false
+  xy: 1380, 814
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0004_图层-19
+  rotate: false
+  xy: 1672, 776
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0005_图层-18
+  rotate: false
+  xy: 2, 672
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0006_图层-17
+  rotate: false
+  xy: 294, 658
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0007_图层-16
+  rotate: false
+  xy: 586, 609
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0008_图层-15
+  rotate: false
+  xy: 878, 573
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0009_图层-14
+  rotate: false
+  xy: 1170, 558
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0010_图层-13
+  rotate: false
+  xy: 1462, 520
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0011_图层-12
+  rotate: false
+  xy: 1754, 520
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0012_图层-11
+  rotate: false
+  xy: 2, 416
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0013_图层-10
+  rotate: false
+  xy: 294, 402
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0014_图层-9
+  rotate: false
+  xy: 586, 353
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0015_图层-8
+  rotate: false
+  xy: 878, 317
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0016_图层-7
+  rotate: false
+  xy: 1170, 302
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0017_图层-6
+  rotate: false
+  xy: 1462, 264
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0018_图层-5
+  rotate: false
+  xy: 1754, 264
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0019_图层-4
+  rotate: false
+  xy: 2, 160
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0020_图层-3
+  rotate: false
+  xy: 294, 146
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+li_0021_图层-2
+  rotate: false
+  xy: 586, 97
+  size: 290, 254
+  orig: 290, 254
+  offset: 0, 0
+  index: -1
+
+CashArrived_2.png
+size: 1817, 1493
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+_0012_图层-123
+  rotate: false
+  xy: 2, 2
+  size: 400, 283
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0013_图层-122
+  rotate: true
+  xy: 1507, 1091
+  size: 400, 306
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0014_图层-121
+  rotate: true
+  xy: 1175, 1091
+  size: 400, 330
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0015_图层-120
+  rotate: true
+  xy: 1166, 287
+  size: 400, 353
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0016_图层-119
+  rotate: true
+  xy: 790, 689
+  size: 400, 375
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0017_图层-118
+  rotate: true
+  xy: 2, 287
+  size: 400, 397
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0018_图层-117
+  rotate: false
+  xy: 2, 1091
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0019_图层-116
+  rotate: true
+  xy: 401, 287
+  size: 400, 397
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0020_图层-115
+  rotate: false
+  xy: 2, 689
+  size: 400, 400
+  orig: 400, 400
+  offset: 0, 0
+  index: -1
+_0021_图层-114
+  rotate: true
+  xy: 404, 689
+  size: 400, 384
+  orig: 400, 400
+  offset: 0, 16
+  index: -1
+_0022_图层-149
+  rotate: true
+  xy: 803, 1091
+  size: 400, 370
+  orig: 400, 400
+  offset: 0, 30
+  index: -1
+_0023_图层-148
+  rotate: true
+  xy: 404, 1091
+  size: 400, 397
+  orig: 400, 400
+  offset: 0, 3
+  index: -1
+_0024_图层-147
+  rotate: true
+  xy: 1167, 689
+  size: 400, 335
+  orig: 400, 400
+  offset: 0, 65
+  index: -1
+_0025_图层-146
+  rotate: true
+  xy: 800, 287
+  size: 400, 364
+  orig: 400, 400
+  offset: 0, 36
+  index: -1
+_0026_图层-145
+  rotate: true
+  xy: 1504, 689
+  size: 400, 311
+  orig: 400, 400
+  offset: 0, 89
+  index: -1
+_0027_图层-144
+  rotate: false
+  xy: 404, 3
+  size: 400, 282
+  orig: 400, 400
+  offset: 0, 101
+  index: -1
+_0028_图层-143
+  rotate: false
+  xy: 806, 9
+  size: 400, 276
+  orig: 400, 400
+  offset: 0, 115
+  index: -1
+_0029_图层-142
+  rotate: false
+  xy: 1208, 11
+  size: 400, 274
+  orig: 400, 400
+  offset: 0, 125
+  index: -1

@@ -1,0 +1,158 @@
+{
+  "ver": "1.0.8",
+  "importer": "sprite-atlas",
+  "imported": true,
+  "uuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "16047": {
+      "importer": "sprite-frame",
+      "uuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6@16047",
+      "displayName": "",
+      "id": "16047",
+      "name": "wild_symbol",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": -1,
+        "trimX": 2,
+        "trimY": 3,
+        "width": 459,
+        "height": 327,
+        "rawWidth": 463,
+        "rawHeight": 332,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "fd4aadc3-eb34-446e-9802-4162a9800f0a@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7c232": {
+      "importer": "sprite-frame",
+      "uuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6@7c232",
+      "displayName": "",
+      "id": "7c232",
+      "name": "s_wild",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 10,
+        "trimX": 1,
+        "trimY": 1,
+        "width": 304,
+        "height": 330,
+        "rawWidth": 430,
+        "rawHeight": 430,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "fd4aadc3-eb34-446e-9802-4162a9800f0a@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e1aa2": {
+      "importer": "sprite-frame",
+      "uuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6@e1aa2",
+      "displayName": "",
+      "id": "e1aa2",
+      "name": "s_wild_blur",
+      "userData": {
+        "importer": "sprite-frame",
+        "atlasUuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 5,
+        "trimX": 307,
+        "trimY": 1,
+        "width": 155,
+        "height": 171,
+        "rawWidth": 215,
+        "rawHeight": 215,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [],
+          "indexes": [],
+          "uv": [],
+          "nuv": [],
+          "minPos": [],
+          "maxPos": []
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "fd4aadc3-eb34-446e-9802-4162a9800f0a@6c48a"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "atlasTextureName": "wild_symbol.png",
+    "format": 2,
+    "textureUuid": "fd4aadc3-eb34-446e-9802-4162a9800f0a@6c48a",
+    "uuid": "ef8d2e2d-578f-40bd-8798-9667164f5cb6"
+  }
+}

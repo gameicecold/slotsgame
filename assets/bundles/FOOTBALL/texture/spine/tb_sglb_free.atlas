@@ -1,0 +1,48 @@
+
+tb_sglb_free.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FREE
+  rotate: false
+  xy: 1460, 112
+  size: 508, 172
+  orig: 508, 172
+  offset: 0, 0
+  index: -1
+SPINS
+  rotate: false
+  xy: 888, 110
+  size: 570, 174
+  orig: 570, 174
+  offset: 0, 0
+  index: -1
+lansetexiao
+  rotate: false
+  xy: 0, 255
+  size: 886, 750
+  orig: 886, 750
+  offset: 0, 0
+  index: -1
+texiao5
+  rotate: false
+  xy: 888, 286
+  size: 722, 337
+  orig: 722, 337
+  offset: 0, 0
+  index: -1
+texiao7
+  rotate: false
+  xy: 0, 0
+  size: 586, 253
+  orig: 586, 253
+  offset: 0, 0
+  index: -1
+texiao8
+  rotate: false
+  xy: 888, 625
+  size: 708, 380
+  orig: 708, 380
+  offset: 0, 0
+  index: -1

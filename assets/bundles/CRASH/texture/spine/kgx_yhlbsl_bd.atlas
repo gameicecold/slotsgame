@@ -1,0 +1,20 @@
+
+kgx_yhlbsl_bd.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a10b
+  rotate: false
+  xy: 0, 53
+  size: 369, 41
+  orig: 369, 41
+  offset: 0, 0
+  index: -1
+b4_1b
+  rotate: false
+  xy: 371, 0
+  size: 264, 94
+  orig: 264, 94
+  offset: 0, 0
+  index: -1

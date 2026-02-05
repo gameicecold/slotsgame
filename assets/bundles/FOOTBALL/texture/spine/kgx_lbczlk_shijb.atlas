@@ -1,0 +1,83 @@
+
+kgx_lbczlk_shijb.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b0
+  rotate: false
+  xy: 0, 142
+  size: 341, 301
+  orig: 341, 301
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 0, 0
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b10
+  rotate: false
+  xy: 829, 161
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 343, 303
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b3
+  rotate: false
+  xy: 162, 0
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b4
+  rotate: false
+  xy: 343, 161
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b5
+  rotate: false
+  xy: 505, 303
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b6
+  rotate: false
+  xy: 505, 161
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b7
+  rotate: false
+  xy: 667, 303
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b8
+  rotate: false
+  xy: 667, 161
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1
+b9
+  rotate: false
+  xy: 829, 303
+  size: 160, 140
+  orig: 160, 140
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,90 @@
+
+tb_lbbzlb_x3.png
+size: 259,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 0, 0
+  size: 102, 69
+  orig: 108, 72
+  offset: 4, 1
+  index: -1
+a2
+  rotate: false
+  xy: 0, 253
+  size: 127, 127
+  orig: 129, 129
+  offset: 1, 1
+  index: -1
+a3
+  rotate: true
+  xy: 224, 289
+  size: 128, 29
+  orig: 130, 31
+  offset: 1, 1
+  index: -1
+b1
+  rotate: true
+  xy: 152, 266
+  size: 151, 70
+  orig: 157, 76
+  offset: 3, 3
+  index: -1
+b2
+  rotate: false
+  xy: 96, 89
+  size: 123, 53
+  orig: 129, 59
+  offset: 3, 3
+  index: -1
+c1
+  rotate: false
+  xy: 0, 71
+  size: 94, 85
+  orig: 100, 99
+  offset: 4, 6
+  index: -1
+c2
+  rotate: false
+  xy: 0, 382
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 182, 9
+  size: 77, 78
+  orig: 90, 84
+  offset: 9, 3
+  index: -1
+d01
+  rotate: false
+  xy: 104, 5
+  size: 76, 82
+  orig: 131, 133
+  offset: 24, 17
+  index: -1
+d02
+  rotate: false
+  xy: 0, 158
+  size: 96, 93
+  orig: 131, 133
+  offset: 14, 9
+  index: -1
+d03
+  rotate: false
+  xy: 129, 144
+  size: 122, 120
+  orig: 131, 133
+  offset: 6, 5
+  index: -1
+d04
+  rotate: false
+  xy: 152, 419
+  size: 104, 113
+  orig: 131, 133
+  offset: 4, 16
+  index: -1

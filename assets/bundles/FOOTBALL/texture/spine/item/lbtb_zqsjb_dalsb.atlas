@@ -1,0 +1,139 @@
+
+lbtb_zqsjb_dalsb.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1
+  rotate: false
+  xy: 208, 105
+  size: 168, 139
+  orig: 168, 139
+  offset: 0, 0
+  index: -1
+a3
+  rotate: false
+  xy: 378, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1
+a3b
+  rotate: false
+  xy: 439, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1
+a3c
+  rotate: false
+  xy: 0, 39
+  size: 206, 205
+  orig: 206, 205
+  offset: 0, 0
+  index: -1
+b0
+  rotate: false
+  xy: 208, 48
+  size: 159, 55
+  orig: 159, 55
+  offset: 0, 0
+  index: -1
+b1
+  rotate: false
+  xy: 948, 170
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 866, 125
+  size: 37, 37
+  orig: 37, 37
+  offset: 0, 0
+  index: -1
+b3
+  rotate: true
+  xy: 40, 6
+  size: 31, 39
+  orig: 31, 39
+  offset: 0, 0
+  index: -1
+b4
+  rotate: false
+  xy: 948, 205
+  size: 35, 39
+  orig: 35, 39
+  offset: 0, 0
+  index: -1
+b5
+  rotate: true
+  xy: 905, 131
+  size: 31, 39
+  orig: 31, 39
+  offset: 0, 0
+  index: -1
+b6
+  rotate: false
+  xy: 0, 0
+  size: 38, 37
+  orig: 38, 37
+  offset: 0, 0
+  index: -1
+b7
+  rotate: false
+  xy: 985, 211
+  size: 29, 33
+  orig: 29, 33
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 866, 164
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+f1
+  rotate: false
+  xy: 500, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1
+f2
+  rotate: false
+  xy: 561, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1
+f3
+  rotate: false
+  xy: 622, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1
+f4
+  rotate: false
+  xy: 683, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1
+f5
+  rotate: false
+  xy: 744, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1
+f6
+  rotate: false
+  xy: 805, 112
+  size: 59, 132
+  orig: 59, 132
+  offset: 0, 0
+  index: -1

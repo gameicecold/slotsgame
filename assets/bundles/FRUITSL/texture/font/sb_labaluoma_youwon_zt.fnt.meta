@@ -1,0 +1,176 @@
+{
+  "ver": "1.0.6",
+  "importer": "bitmap-font",
+  "imported": true,
+  "uuid": "765a61b6-169c-45a7-bae5-f451ddd14424",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "_fntConfig": {
+      "commonHeight": 145,
+      "fontSize": 36,
+      "atlasName": "sb_labaluoma_youwon_zt.png",
+      "fontDefDictionary": {
+        "9": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 408
+        },
+        "32": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 51
+        },
+        "44": {
+          "rect": {
+            "x": 258,
+            "y": 34,
+            "width": 32,
+            "height": 52
+          },
+          "xOffset": 0,
+          "yOffset": 82,
+          "xAdvance": 40
+        },
+        "46": {
+          "rect": {
+            "x": 258,
+            "y": 0,
+            "width": 33,
+            "height": 33
+          },
+          "xOffset": 0,
+          "yOffset": 82,
+          "xAdvance": 41
+        },
+        "48": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 89,
+            "height": 109
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 97
+        },
+        "49": {
+          "rect": {
+            "x": 248,
+            "y": 220,
+            "width": 55,
+            "height": 106
+          },
+          "xOffset": 0,
+          "yOffset": 3,
+          "xAdvance": 63
+        },
+        "50": {
+          "rect": {
+            "x": 176,
+            "y": 0,
+            "width": 81,
+            "height": 108
+          },
+          "xOffset": 0,
+          "yOffset": 1,
+          "xAdvance": 89
+        },
+        "51": {
+          "rect": {
+            "x": 175,
+            "y": 110,
+            "width": 83,
+            "height": 109
+          },
+          "xOffset": 0,
+          "yOffset": 2,
+          "xAdvance": 91
+        },
+        "52": {
+          "rect": {
+            "x": 0,
+            "y": 220,
+            "width": 82,
+            "height": 106
+          },
+          "xOffset": 0,
+          "yOffset": 4,
+          "xAdvance": 90
+        },
+        "53": {
+          "rect": {
+            "x": 83,
+            "y": 220,
+            "width": 82,
+            "height": 107
+          },
+          "xOffset": 0,
+          "yOffset": 5,
+          "xAdvance": 90
+        },
+        "54": {
+          "rect": {
+            "x": 88,
+            "y": 110,
+            "width": 86,
+            "height": 109
+          },
+          "xOffset": 0,
+          "yOffset": 3,
+          "xAdvance": 94
+        },
+        "55": {
+          "rect": {
+            "x": 166,
+            "y": 220,
+            "width": 81,
+            "height": 106
+          },
+          "xOffset": 0,
+          "yOffset": 6,
+          "xAdvance": 89
+        },
+        "56": {
+          "rect": {
+            "x": 0,
+            "y": 110,
+            "width": 87,
+            "height": 109
+          },
+          "xOffset": 0,
+          "yOffset": 6,
+          "xAdvance": 95
+        },
+        "57": {
+          "rect": {
+            "x": 90,
+            "y": 0,
+            "width": 85,
+            "height": 109
+          },
+          "xOffset": 0,
+          "yOffset": 5,
+          "xAdvance": 93
+        }
+      },
+      "kerningDict": {}
+    },
+    "fontSize": 36,
+    "textureUuid": "127eec10-8658-45b3-978c-28e13adf31fc"
+  }
+}

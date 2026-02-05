@@ -1,0 +1,139 @@
+
+meinv.png
+size: 493,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijing
+  rotate: true
+  xy: 130, 14
+  size: 128, 125
+  orig: 137, 129
+  offset: 4, 1
+  index: -1
+dingfa1
+  rotate: true
+  xy: 186, 0
+  size: 12, 10
+  orig: 14, 12
+  offset: 1, 1
+  index: -1
+dingfa2
+  rotate: true
+  xy: 463, 49
+  size: 32, 18
+  orig: 36, 23
+  offset: 1, 4
+  index: -1
+g
+  rotate: true
+  xy: 0, 11
+  size: 131, 128
+  orig: 143, 137
+  offset: 7, 8
+  index: -1
+lian
+  rotate: false
+  xy: 401, 82
+  size: 56, 60
+  orig: 58, 87
+  offset: 2, 27
+  index: -1
+shenti
+  rotate: true
+  xy: 257, 32
+  size: 110, 78
+  orig: 110, 78
+  offset: 0, 0
+  index: -1
+toudai
+  rotate: false
+  xy: 340, 1
+  size: 57, 36
+  orig: 60, 40
+  offset: 1, 2
+  index: -1
+toudai2
+  rotate: true
+  xy: 303, 1
+  size: 29, 35
+  orig: 29, 35
+  offset: 0, 0
+  index: -1
+wwww
+  rotate: true
+  xy: 399, 4
+  size: 38, 82
+  orig: 40, 82
+  offset: 1, 0
+  index: -1
+xianglian
+  rotate: true
+  xy: 421, 46
+  size: 34, 40
+  orig: 39, 41
+  offset: 1, 1
+  index: -1
+youer
+  rotate: true
+  xy: 168, 2
+  size: 10, 16
+  orig: 12, 18
+  offset: 1, 1
+  index: -1
+youfa1
+  rotate: true
+  xy: 337, 39
+  size: 24, 42
+  orig: 24, 42
+  offset: 0, 0
+  index: -1
+youfa2
+  rotate: true
+  xy: 257, 2
+  size: 28, 44
+  orig: 28, 44
+  offset: 0, 0
+  index: -1
+youfa3
+  rotate: false
+  xy: 459, 105
+  size: 34, 37
+  orig: 34, 37
+  offset: 0, 0
+  index: -1
+youfa4
+  rotate: false
+  xy: 130, 2
+  size: 18, 10
+  orig: 20, 12
+  offset: 1, 1
+  index: -1
+youshou
+  rotate: false
+  xy: 337, 65
+  size: 62, 77
+  orig: 64, 78
+  offset: 2, 0
+  index: -1
+zuoer
+  rotate: true
+  xy: 150, 1
+  size: 11, 16
+  orig: 13, 18
+  offset: 1, 1
+  index: -1
+zuofa1
+  rotate: true
+  xy: 381, 44
+  size: 19, 38
+  orig: 19, 38
+  offset: 0, 0
+  index: -1
+zuofa2
+  rotate: true
+  xy: 459, 83
+  size: 20, 31
+  orig: 23, 31
+  offset: 3, 0
+  index: -1

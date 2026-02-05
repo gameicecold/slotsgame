@@ -1,0 +1,16 @@
+1、cocos creator构建目录如android-002
+2、cache文件夹下的userCashe0.json 哪个需要热更，那个版本号+1，比如"version": "1.0.0.0"-》"1.0.0.1"
+3、修改androidHotUpdateTool.js文件的以下内容：
+
+
+const aName = "Jackpot Slots" //修改app名字
+const appIdNM = "com.jackpotslots.game" //修改包名
+
+4、vscode 调试运行node.js  androidHotUpdateTool.js 文件，生成manifest文件
+5、拷贝android-002的assets下的assets，jsb-adapter，manifest,src,main.js 文件到s3存储桶
+6、删除不需要打进包的那些子游戏，在assets下,比如AZTEC不想打进包，那就删除这个文件夹
+7、androidstudio rebuild 产生apk
+
+
+userCache0.json  ====   0是尼日的国家标识
+userCache.json  ====   是备份用的

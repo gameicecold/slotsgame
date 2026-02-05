@@ -1,0 +1,55 @@
+
+ZX.png
+size: 241,278
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+g
+  rotate: false
+  xy: 123, 63
+  size: 80, 80
+  orig: 90, 91
+  offset: 5, 6
+  index: -1
+gg
+  rotate: false
+  xy: 0, 31
+  size: 121, 119
+  orig: 147, 142
+  offset: 13, 14
+  index: -1
+kuang
+  rotate: false
+  xy: 0, 152
+  size: 127, 126
+  orig: 129, 128
+  offset: 1, 1
+  index: -1
+zi
+  rotate: false
+  xy: 0, 0
+  size: 128, 29
+  orig: 130, 31
+  offset: 1, 1
+  index: -1
+zz1
+  rotate: true
+  xy: 190, 4
+  size: 57, 51
+  orig: 61, 55
+  offset: 2, 2
+  index: -1
+zz2
+  rotate: false
+  xy: 130, 9
+  size: 58, 52
+  orig: 62, 55
+  offset: 2, 1
+  index: -1
+zz3
+  rotate: true
+  xy: 129, 145
+  size: 133, 106
+  orig: 135, 125
+  offset: 0, 11
+  index: -1

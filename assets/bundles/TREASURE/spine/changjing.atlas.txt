@@ -1,0 +1,62 @@
+
+changjing.png
+size: 551,229
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b1
+  rotate: false
+  xy: 360, 159
+  size: 151, 70
+  orig: 157, 76
+  offset: 3, 3
+  index: -1
+b2
+  rotate: true
+  xy: 360, 34
+  size: 123, 53
+  orig: 129, 59
+  offset: 3, 3
+  index: -1
+c6
+  rotate: true
+  xy: 415, 80
+  size: 77, 78
+  orig: 90, 84
+  offset: 9, 3
+  index: -1
+deng
+  rotate: true
+  xy: 495, 85
+  size: 72, 55
+  orig: 75, 56
+  offset: 2, 0
+  index: -1
+dengguang
+  rotate: true
+  xy: 0, 1
+  size: 228, 358
+  orig: 374, 501
+  offset: 0, 111
+  index: -1
+guang
+  rotate: false
+  xy: 480, 17
+  size: 61, 61
+  orig: 75, 66
+  offset: 8, 3
+  index: -1
+huo
+  rotate: false
+  xy: 415, 0
+  size: 63, 78
+  orig: 63, 78
+  offset: 0, 0
+  index: -1
+zhizhhu
+  rotate: false
+  xy: 513, 192
+  size: 38, 37
+  orig: 40, 39
+  offset: 1, 1
+  index: -1

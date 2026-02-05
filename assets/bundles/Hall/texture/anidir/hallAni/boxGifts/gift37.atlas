@@ -1,0 +1,55 @@
+
+gift37.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Big_shpere
+  rotate: false
+  xy: 210, 21
+  size: 33, 33
+  orig: 33, 33
+  offset: 0, 0
+  index: -1
+Dots
+  rotate: false
+  xy: 237, 86
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+biaoqin
+  rotate: false
+  xy: 2, 5
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: -1
+lipin0
+  rotate: false
+  xy: 183, 56
+  size: 52, 47
+  orig: 52, 47
+  offset: 0, 0
+  index: -1
+lipin1
+  rotate: false
+  xy: 102, 2
+  size: 52, 46
+  orig: 52, 46
+  offset: 0, 0
+  index: -1
+lipin2
+  rotate: false
+  xy: 156, 2
+  size: 52, 46
+  orig: 52, 46
+  offset: 0, 0
+  index: -1
+lipin3
+  rotate: false
+  xy: 102, 50
+  size: 79, 53
+  orig: 79, 53
+  offset: 0, 0
+  index: -1

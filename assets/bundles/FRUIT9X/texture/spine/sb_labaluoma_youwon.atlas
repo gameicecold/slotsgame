@@ -1,0 +1,97 @@
+
+sb_labaluoma_youwon.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a1_4
+  rotate: true
+  xy: 903, 273
+  size: 226, 110
+  orig: 226, 110
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 265, 2
+  size: 175, 70
+  orig: 175, 70
+  offset: 0, 0
+  index: -1
+a2b
+  rotate: false
+  xy: 0, 386
+  size: 451, 113
+  orig: 451, 113
+  offset: 0, 0
+  index: -1
+a3
+  rotate: false
+  xy: 0, 0
+  size: 263, 261
+  orig: 263, 261
+  offset: 0, 0
+  index: -1
+a4
+  rotate: false
+  xy: 453, 207
+  size: 279, 112
+  orig: 279, 112
+  offset: 0, 0
+  index: -1
+a5
+  rotate: false
+  xy: 453, 397
+  size: 448, 102
+  orig: 448, 102
+  offset: 0, 0
+  index: -1
+a6
+  rotate: false
+  xy: 774, 315
+  size: 88, 80
+  orig: 88, 80
+  offset: 0, 0
+  index: -1
+a7
+  rotate: false
+  xy: 0, 263
+  size: 441, 121
+  orig: 441, 121
+  offset: 0, 0
+  index: -1
+b2_3
+  rotate: false
+  xy: 453, 47
+  size: 282, 62
+  orig: 282, 62
+  offset: 0, 0
+  index: -1
+b2_3b
+  rotate: false
+  xy: 453, 321
+  size: 319, 74
+  orig: 319, 74
+  offset: 0, 0
+  index: -1
+b3_1
+  rotate: true
+  xy: 737, 5
+  size: 308, 70
+  orig: 308, 70
+  offset: 0, 0
+  index: -1
+b4_1b
+  rotate: false
+  xy: 453, 111
+  size: 264, 94
+  orig: 264, 94
+  offset: 0, 0
+  index: -1
+c1
+  rotate: false
+  xy: 265, 74
+  size: 186, 187
+  orig: 186, 187
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,69 @@
+
+tb_lbwsj_em.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a2
+  rotate: false
+  xy: 0, 0
+  size: 129, 59
+  orig: 129, 59
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 873, 425
+  size: 90, 84
+  orig: 90, 84
+  offset: 0, 0
+  index: -1
+em
+  rotate: true
+  xy: 480, 311
+  size: 198, 219
+  orig: 198, 219
+  offset: 0, 0
+  index: -1
+em_bg
+  rotate: false
+  xy: 0, 61
+  size: 206, 218
+  orig: 206, 218
+  offset: 0, 0
+  index: -1
+em_bg2
+  rotate: false
+  xy: 701, 338
+  size: 170, 171
+  orig: 170, 171
+  offset: 0, 0
+  index: -1
+em_bg_guang
+  rotate: false
+  xy: 0, 281
+  size: 228, 228
+  orig: 228, 228
+  offset: 0, 0
+  index: -1
+l
+  rotate: false
+  xy: 230, 290
+  size: 56, 44
+  orig: 56, 44
+  offset: 0, 0
+  index: -1
+r
+  rotate: false
+  xy: 131, 3
+  size: 42, 56
+  orig: 42, 56
+  offset: 0, 0
+  index: -1
+wq
+  rotate: false
+  xy: 230, 336
+  size: 248, 173
+  orig: 248, 173
+  offset: 0, 0
+  index: -1

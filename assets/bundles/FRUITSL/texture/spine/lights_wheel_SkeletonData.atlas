@@ -1,0 +1,12 @@
+lights_wheel_SkeletonData.png
+size: 27,28
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light
+  rotate: false
+  xy: 2,2
+  size: 23,24
+  orig: 23,24
+  offset: 0,0
+  index: -1

@@ -1,0 +1,76 @@
+
+baoxiang.png
+size: 816,590
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+RS
+  rotate: false
+  xy: 588, 15
+  size: 25, 25
+  orig: 27, 27
+  offset: 1, 1
+  index: -1
+aaaa
+  rotate: false
+  xy: 739, 271
+  size: 77, 71
+  orig: 91, 75
+  offset: 9, 1
+  index: -1
+bs
+  rotate: false
+  xy: 588, 253
+  size: 149, 89
+  orig: 151, 97
+  offset: 1, 4
+  index: -1
+g
+  rotate: false
+  xy: 0, 0
+  size: 586, 590
+  orig: 685, 685
+  offset: 40, 47
+  index: -1
+ggg
+  rotate: true
+  xy: 588, 344
+  size: 246, 228
+  orig: 254, 237
+  offset: 4, 2
+  index: -1
+ggg1
+  rotate: true
+  xy: 588, 42
+  size: 149, 53
+  orig: 150, 67
+  offset: 0, 0
+  index: -1
+ggggg
+  rotate: false
+  xy: 739, 219
+  size: 50, 50
+  orig: 56, 56
+  offset: 3, 3
+  index: -1
+wenzi
+  rotate: false
+  xy: 588, 193
+  size: 147, 58
+  orig: 153, 63
+  offset: 3, 2
+  index: -1
+xxx1
+  rotate: true
+  xy: 707, 61
+  size: 130, 51
+  orig: 132, 53
+  offset: 1, 1
+  index: -1
+xxxx2
+  rotate: true
+  xy: 643, 51
+  size: 140, 62
+  orig: 142, 64
+  offset: 1, 1
+  index: -1

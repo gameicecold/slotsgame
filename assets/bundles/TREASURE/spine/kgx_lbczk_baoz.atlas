@@ -1,0 +1,118 @@
+
+kgx_lbczk_baoz.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+b1
+  rotate: false
+  xy: 0, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b10
+  rotate: false
+  xy: 504, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b11
+  rotate: false
+  xy: 630, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b12
+  rotate: false
+  xy: 630, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b13
+  rotate: false
+  xy: 756, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b14
+  rotate: false
+  xy: 756, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b15
+  rotate: false
+  xy: 882, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b16
+  rotate: false
+  xy: 882, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b2
+  rotate: false
+  xy: 0, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b3
+  rotate: false
+  xy: 126, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b4
+  rotate: false
+  xy: 126, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b5
+  rotate: false
+  xy: 252, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b6
+  rotate: false
+  xy: 252, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b7
+  rotate: false
+  xy: 378, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b8
+  rotate: false
+  xy: 378, 0
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1
+b9
+  rotate: false
+  xy: 504, 127
+  size: 124, 125
+  orig: 124, 125
+  offset: 0, 0
+  index: -1

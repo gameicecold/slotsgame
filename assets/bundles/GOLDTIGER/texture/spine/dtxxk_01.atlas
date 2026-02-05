@@ -1,0 +1,89 @@
+
+dtxxk_01.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a0
+  rotate: false
+  xy: 0, 848
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a1
+  rotate: false
+  xy: 0, 742
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a2
+  rotate: false
+  xy: 0, 636
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a3
+  rotate: false
+  xy: 0, 530
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a4
+  rotate: false
+  xy: 0, 424
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a5
+  rotate: false
+  xy: 0, 318
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a6
+  rotate: false
+  xy: 0, 212
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a7
+  rotate: false
+  xy: 0, 106
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a8
+  rotate: false
+  xy: 0, 0
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+
+dtxxk_012.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a10
+  rotate: false
+  xy: 0, 0
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1
+a9
+  rotate: false
+  xy: 0, 106
+  size: 1022, 104
+  orig: 1022, 104
+  offset: 0, 0
+  index: -1

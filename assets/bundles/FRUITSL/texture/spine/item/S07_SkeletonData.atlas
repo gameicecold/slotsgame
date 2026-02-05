@@ -1,0 +1,96 @@
+S07_SkeletonData.png
+size: 1944,763
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Starspark_00007
+  rotate: false
+  xy: 1525,395
+  size: 370,366
+  orig: 370,366
+  offset: 0,0
+  index: -1
+cherry2 shadow
+  rotate: false
+  xy: 598,21
+  size: 302,293
+  orig: 302,293
+  offset: 0,0
+  index: -1
+cherry_1 copy
+  rotate: false
+  xy: 326,10
+  size: 270,249
+  orig: 270,249
+  offset: 0,0
+  index: -1
+cherry_1_shadow
+  rotate: false
+  xy: 902,28
+  size: 307,286
+  orig: 307,286
+  offset: 0,0
+  index: -1
+cherry_2 copy
+  rotate: false
+  xy: 1211,59
+  size: 265,255
+  orig: 265,255
+  offset: 0,0
+  index: -1
+cherry_rays
+  rotate: false
+  xy: 561,316
+  size: 480,445
+  orig: 480,445
+  offset: 0,0
+  index: -1
+2
+  rotate: false
+  xy: 1043,316
+  size: 480,445
+  orig: 480,445
+  offset: 0,0
+  index: -1
+drum_particles
+  rotate: false
+  xy: 2,261
+  size: 557,500
+  orig: 557,500
+  offset: 0,0
+  index: -1
+leaf copy
+  rotate: false
+  xy: 1745,87
+  size: 197,70
+  orig: 197,70
+  offset: 0,0
+  index: -1
+leaf_shadow
+  rotate: true
+  xy: 1813,159
+  size: 234,108
+  orig: 234,108
+  offset: 0,0
+  index: -1
+shadow
+  rotate: false
+  xy: 1478,2
+  size: 265,205
+  orig: 265,205
+  offset: 0,0
+  index: -1
+stems copy
+  rotate: true
+  xy: 1525,209
+  size: 184,286
+  orig: 184,286
+  offset: 0,0
+  index: -1
+shadow
+  rotate: true
+  xy: 2,38
+  size: 221,322
+  orig: 221,322
+  offset: 0,0
+  index: -1

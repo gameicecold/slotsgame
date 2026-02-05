@@ -1,0 +1,139 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "24e9221b-d7aa-4c22-882a-18a355c07b9b",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "24e9221b-d7aa-4c22-882a-18a355c07b9b@6c48a",
+      "displayName": "img_gz_football",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "wrapModeT": "clamp-to-edge",
+        "wrapModeS": "clamp-to-edge",
+        "mipfilter": "none",
+        "imageUuidOrDatabaseUri": "24e9221b-d7aa-4c22-882a-18a355c07b9b",
+        "isUuid": true,
+        "visible": false,
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "24e9221b-d7aa-4c22-882a-18a355c07b9b@f9941",
+      "displayName": "img_gz_football",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "importer": "sprite-frame",
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 3,
+        "trimY": 3,
+        "width": 846,
+        "height": 1684,
+        "rawWidth": 852,
+        "rawHeight": 1690,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "imageUuidOrDatabaseUri": "24e9221b-d7aa-4c22-882a-18a355c07b9b@6c48a",
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -423,
+            -842,
+            0,
+            423,
+            -842,
+            0,
+            -423,
+            842,
+            0,
+            423,
+            842,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            3,
+            1687,
+            849,
+            1687,
+            3,
+            3,
+            849,
+            3
+          ],
+          "nuv": [
+            0.0035211267605633804,
+            0.0017751479289940828,
+            0.9964788732394366,
+            0.0017751479289940828,
+            0.0035211267605633804,
+            0.9982248520710059,
+            0.9964788732394366,
+            0.9982248520710059
+          ],
+          "minPos": [
+            -423,
+            -842,
+            0
+          ],
+          "maxPos": [
+            423,
+            842,
+            0
+          ]
+        },
+        "isUuid": true,
+        "atlasUuid": ""
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": true,
+    "redirect": "24e9221b-d7aa-4c22-882a-18a355c07b9b@f9941",
+    "compressSettings": {
+      "useCompressTexture": true,
+      "presetId": "beyDKbBaxDqZLkioSEqOBa"
+    }
+  }
+}

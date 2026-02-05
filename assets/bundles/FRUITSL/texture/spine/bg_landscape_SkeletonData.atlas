@@ -1,0 +1,33 @@
+bg_landscape_SkeletonData.png
+size: 1515,475
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+back_glow
+  rotate: false
+  xy: 1004,196
+  size: 509,277
+  orig: 509,277
+  offset: 0,0
+  index: -1
+back_rays
+  rotate: false
+  xy: 2,2
+  size: 551,471
+  orig: 551,471
+  offset: 0,0
+  index: -1
+box
+  rotate: true
+  xy: 1004,25
+  size: 169,174
+  orig: 169,174
+  offset: 0,0
+  index: -1
+particles
+  rotate: false
+  xy: 555,22
+  size: 447,451
+  orig: 447,451
+  offset: 0,0
+  index: -1

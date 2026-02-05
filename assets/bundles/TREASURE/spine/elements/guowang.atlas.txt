@@ -1,0 +1,139 @@
+
+guowang.png
+size: 597,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+349bf8922e37af859b53e36901173707e8bbb15e498f-LBpRqz_fw1200
+  rotate: false
+  xy: 447, 10
+  size: 50, 50
+  orig: 56, 56
+  offset: 3, 3
+  index: -1
+beijing
+  rotate: false
+  xy: 255, 134
+  size: 135, 135
+  orig: 137, 137
+  offset: 1, 1
+  index: -1
+beijing2
+  rotate: false
+  xy: 392, 134
+  size: 135, 135
+  orig: 135, 135
+  offset: 0, 0
+  index: -1
+beijingguang
+  rotate: false
+  xy: 0, 17
+  size: 253, 252
+  orig: 256, 256
+  offset: 2, 2
+  index: -1
+bozi
+  rotate: false
+  xy: 543, 2
+  size: 31, 11
+  orig: 33, 13
+  offset: 1, 1
+  index: -1
+e0f9fe142d4085fc317fa95a47d23decbb85d6448a15-gOtFFr
+  rotate: false
+  xy: 388, 3
+  size: 57, 57
+  orig: 58, 58
+  offset: 1, 0
+  index: -1
+g
+  rotate: false
+  xy: 255, 4
+  size: 131, 128
+  orig: 143, 137
+  offset: 7, 8
+  index: -1
+huzi1
+  rotate: false
+  xy: 529, 146
+  size: 41, 33
+  orig: 41, 33
+  offset: 0, 0
+  index: -1
+huzi2
+  rotate: true
+  xy: 562, 195
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+meimao
+  rotate: false
+  xy: 576, 2
+  size: 12, 11
+  orig: 14, 15
+  offset: 1, 2
+  index: -1
+meimao2
+  rotate: true
+  xy: 499, 42
+  size: 18, 14
+  orig: 20, 16
+  offset: 1, 1
+  index: -1
+shen
+  rotate: false
+  xy: 388, 62
+  size: 134, 70
+  orig: 136, 72
+  offset: 1, 1
+  index: -1
+tou
+  rotate: false
+  xy: 524, 55
+  size: 70, 77
+  orig: 70, 77
+  offset: 0, 0
+  index: -1
+wwww
+  rotate: true
+  xy: 515, 15
+  size: 38, 82
+  orig: 40, 82
+  offset: 1, 0
+  index: -1
+xianglian
+  rotate: false
+  xy: 568, 243
+  size: 26, 26
+  orig: 28, 28
+  offset: 1, 1
+  index: -1
+yanjing
+  rotate: true
+  xy: 499, 11
+  size: 29, 13
+  orig: 31, 15
+  offset: 1, 1
+  index: -1
+youfa
+  rotate: false
+  xy: 529, 225
+  size: 37, 44
+  orig: 37, 44
+  offset: 0, 0
+  index: -1
+zuoer
+  rotate: true
+  xy: 514, 0
+  size: 13, 27
+  orig: 15, 29
+  offset: 1, 1
+  index: -1
+zuofa
+  rotate: false
+  xy: 529, 181
+  size: 31, 42
+  orig: 31, 42
+  offset: 0, 0
+  index: -1

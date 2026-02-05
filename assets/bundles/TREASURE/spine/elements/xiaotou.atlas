@@ -1,0 +1,48 @@
+
+xiaotou.png
+size: 488,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijingguang
+  rotate: false
+  xy: 0, 0
+  size: 253, 252
+  orig: 256, 256
+  offset: 2, 2
+  index: -1
+di
+  rotate: false
+  xy: 255, 129
+  size: 123, 123
+  orig: 127, 127
+  offset: 2, 2
+  index: -1
+ershi
+  rotate: true
+  xy: 380, 163
+  size: 22, 55
+  orig: 22, 55
+  offset: 0, 0
+  index: -1
+kuang
+  rotate: false
+  xy: 255, 6
+  size: 121, 121
+  orig: 123, 123
+  offset: 1, 1
+  index: -1
+shou
+  rotate: true
+  xy: 380, 187
+  size: 65, 46
+  orig: 65, 46
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 378, 10
+  size: 110, 117
+  orig: 110, 117
+  offset: 0, 0
+  index: -1

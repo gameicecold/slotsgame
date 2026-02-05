@@ -1,0 +1,41 @@
+
+dlbj_bj_labsjb.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a4
+  rotate: true
+  xy: 401, 57
+  size: 69, 275
+  orig: 69, 275
+  offset: 0, 0
+  index: -1
+a6
+  rotate: true
+  xy: 401, 0
+  size: 55, 262
+  orig: 55, 262
+  offset: 0, 0
+  index: -1
+b3
+  rotate: false
+  xy: 0, 56
+  size: 399, 70
+  orig: 399, 70
+  offset: 0, 0
+  index: -1
+c1
+  rotate: false
+  xy: 0, 35
+  size: 19, 19
+  orig: 19, 19
+  offset: 0, 0
+  index: -1
+c6
+  rotate: false
+  xy: 678, 42
+  size: 90, 84
+  orig: 90, 84
+  offset: 0, 0
+  index: -1
